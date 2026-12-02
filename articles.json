@@ -1,5 +1,455 @@
 [
   {
+    "title": "ICE Detention of Parents Threatens Health of Their Children With Disabilities",
+    "url": "https://kffhealthnews.org/mental-health/disabled-disabilities-children-health-impacts-immigrant-parents-detention-ice/",
+    "summary": "Parents detained by Immigration and Customs Enforcement have been separated from children with chronic health conditions who rely on them for care. Medical providers say that these disruptions can have lifelong impacts on the children’s well-being.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-01T10:00:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "The Calculated Risk of Going Without Health Insurance",
+    "url": "https://kffhealthnews.org/insurance/healthq-cost-vs-risk-of-going-without-health-insurance/",
+    "summary": "Weighing the cost of health coverage against the risk of going without it? Here’s what to consider before making that call.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-01T10:00:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
+    "url": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
+    "summary": "Aidoc’s blinded, peer-review-style evaluation of First Read looked at more than 20,000 CT and chest X-ray images. Results showed that when First Read was used to help draft imaging reports, there were 45% fewer clinically significant discrepancies for CT scans and 31% fewer for chest X-rays. The post New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-02T00:04:28+00:00",
+    "date_str": "Dec 02, 2026"
+  },
+  {
+    "title": "MedCity FemFwd: What the Midterm Results Mean for Women’s Health",
+    "url": "https://medcitynews.com/2026/12/medcity-femfwd-what-the-midterm-results-mean-for-womens-health/",
+    "summary": "In this episode, we’re joined by Kathryn Schubert, president and CEO of the Society for Women’s Health Research. We discuss the recent midterm election results and what they mean for women’s health. The post MedCity FemFwd: What the Midterm Results Mean for Women’s Health appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-01T23:26:08+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
+    "url": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
+    "summary": "Carrot launched Good Answers, an AI agent providing evidence-based support for pregnancy and postpartum. The post Carrot Launches AI Agent to Support Pregnancy and Postpartum appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-01T23:08:55+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Why Mental Health’s Next Investable Wave Will Be Care Infrastructure",
+    "url": "https://medcitynews.com/2026/12/why-mental-healths-next-investable-wave-will-be-care-infrastructure/",
+    "summary": "An infrastructure business will generally be more commercially attractive if it addresses an ongoing issue, is part of routine practice and gives the customer a measurable reason to renew. The post Why Mental Health’s Next Investable Wave Will Be Care Infrastructure appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-01T14:57:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Will 2027 Be the Turning Point for FHIR Adoption?",
+    "url": "https://medcitynews.com/2026/12/will-2027-be-the-turning-point-for-fhir-adoption/",
+    "summary": "The ultimate measure of success will be whether authorization requests can move seamlessly without redundant manual entry, if external clinical data is trusted and actively utilized, and whether staff spend less time chasing missing information. The post Will 2027 Be the Turning Point for FHIR Adoption? appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-01T14:27:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Infinitus Systems CEO Shares Vision for AI to Reduce Prior Authorization Obstacles to Get Prescription Drugs to Patients",
+    "url": "https://medcitynews.com/2026/12/infinitus-systems-ceo-shares-vision-for-ai-to-reduce-prior-authorization-obstacles-to-get-prescription-drugs-to-patients/",
+    "summary": "In an interview at HLTH, Infinitus Systems CEO Ankit Jain talked about new partnerships with Google and Open AI and the value it provides to pharma companies. The post Infinitus Systems CEO Shares Vision for AI to Reduce Prior Authorization Obstacles to Get Prescription Drugs to Patients appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-01T12:40:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "MedCity Pivot Podcast: How to Bring Clarity to the Financial Experience for Healthcare Consumers",
+    "url": "https://medcitynews.com/2026/12/medcity-pivot-podcast-how-to-bring-clarity-to-the-financial-experience-for-healthcare-consumers/",
+    "summary": "[Sponsored] On the latest episode, Zelis Senior Vice President and General Manager, Commercial Growth and Partnerships, Dylan Papa, highlighted how the company is working to bring clarity to consumer healthcare coverage and costs. The post MedCity Pivot Podcast: How to Bring Clarity to the Financial Experience for Healthcare Consumers appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-01T12:30:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Dengue fever infections have jumped since 2000, new report shows",
+    "url": "https://www.statnews.com/2026/12/01/dengue-fever-infections-increase-climate-change-urbanization-lancet/?utm_campaign=rss",
+    "summary": "The viral infection dengue is spreading more rapidly — and widely — as the world warms and urbanizes, a worrisome trend.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T23:30:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
+    "url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/?utm_campaign=rss",
+    "summary": "Sara Brenner and Jeff Vacirca are MAHA-aligned doctors set to take on major roles at the FDA.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T22:31:54+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Opinion: Our new research shows there is a path out of distrust in public health",
+    "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+    "summary": "“There is a path for public health officials to rebuild trust, however tenuous and conditional,” write Patrick Ruffini and J. Stephen Morrison.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T20:00:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
+    "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
+    "summary": "FDA representatives faced questions about the agency's approach to regulating AI, during a major radiology conference in Chicago.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T19:44:05+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "STAT+: A profile of Judy Faulkner, and a new FDA leader",
+    "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-profile-sara-brenner-fda-acting-commissioner-dc-diagnosis/?utm_campaign=rss",
+    "summary": "RFK Jr. taps a new team to lead the FDA, and a deep dive on the CEO of Epic Systems.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T15:27:42+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "STAT+: At Epic, Judy Faulkner is firmly in control",
+    "url": "https://www.statnews.com/2026/12/01/epic-judy-faulkner-is-firmly-in-control-health-tech/?utm_campaign=rss",
+    "summary": "In this edition of STAT Health Tech: A profile of Epic CEO, Judy Faulkner, DEA finalizes telemedicine rule, and updates from RSNA 2026.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T14:29:28+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "STAT+: Pharmalittle: We’re reading about an acting FDA commish, a potential Keytruda rival, and more",
+    "url": "https://www.statnews.com/pharmalot/2026/12/01/acting-fda-commissioner-sara-brenner-potential-keytruda-rival/?utm_campaign=rss",
+    "summary": "Sara Brenner, a preventive medicine physician and ally of the MAHA movement, has been appointed acting head of the FDA",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T14:23:54+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "STAT+: FDA sees Candel’s prostate cancer data as insufficient",
+    "url": "https://www.statnews.com/2026/12/01/biotech-news-fda-sees-candel-prostate-cancer-data-as-insufficient/?utm_campaign=rss",
+    "summary": "The FDA told Candel Therapeutics that the company's proposed application for its prostate cancer drug is insufficient. Here's why.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T14:09:06+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Opinion: Doctors in training have to get out of the classroom and into the living room",
+    "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
+    "summary": "“‘Community-engaged medical education’ is the way to train, and forge, a new kind of 21st-century doctor,” writes medical school dean Jeffrey Boscamp.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T09:30:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "STAT+: Epic Systems is the house that Judy Faulkner built. She intends to defend it",
+    "url": "https://www.statnews.com/2026/12/01/judy-faulkner-epic-systems-power-control-conflict/?utm_campaign=rss",
+    "summary": "Judith Faulker, the revered longtime CEO of Epic, has shepherded the electronic health records giant to industry dominance. Read a deep dive into how her singular focus has brought plenty…",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-01T09:30:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "DEA Finalizes Telehealth Prescribing Rule for Controlled Substances",
+    "url": "https://www.medpagetoday.com/practicemanagement/telehealth/124098",
+    "summary": "(MedPage Today) -- The Drug Enforcement Administration issued a final rule that allows doctors to prescribe controlled substances remotely, extending some flexibilities established during the COVID pandemic. Clinicians can continue prescribing...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T22:39:40+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Hospitalized Women With Electrolyte Disorder May Fare Better Than Men",
+    "url": "https://www.medpagetoday.com/nephrology/generalnephrology/124097",
+    "summary": "(MedPage Today) -- Hospitalized women with chronic hyponatremia had lower risks of 30-day mortality and rehospitalization than men despite having slightly lower plasma sodium levels and reporting more symptoms, a prospective cohort study nested...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T22:21:05+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Does 'Jump Training' Really Help Prevent Bone Loss in Women?",
+    "url": "https://www.medpagetoday.com/popmedicine/cultureclinic/124095",
+    "summary": "(MedPage Today) -- Social media is hopping with videos advising pre- and peri-menopausal women to do \"jump training\" to boost bone mineral density -- and experts say there's actually decent evidence behind this trend. Everyone from physical...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T20:36:28+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Sogroya Label Expands; New Diabetic Ketoacidosis Algorithm; Brain Stim for Obesity?",
+    "url": "https://www.medpagetoday.com/endocrinology/generalendocrinology/124093",
+    "summary": "(MedPage Today) -- The FDA expanded the approval of somapacitan (Sogroya) to treat growth failure associated with Turner syndrome in children 30 months and older, Novo Nordisk announced. Continuous glucose monitoring modestly improved HbA1c, but...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T19:50:51+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Brain Organoids in Space; Parkinson's and Cancer; Gabapentin Test Approved",
+    "url": "https://www.medpagetoday.com/neurology/generalneurology/124092",
+    "summary": "(MedPage Today) -- In lab-grown human cortical organoids carrying familial Alzheimer's mutations, spaceflight triggered shifts in amyloid-beta processing and tau phosphorylation that varied depending on genetic background. (Science Advances) Ubrogepant...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T19:41:23+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Who Benefits Most From Added Durvalumab in Non-Muscle-Invasive Bladder Cancer?",
+    "url": "https://www.medpagetoday.com/meetingcoverage/esmoexpertroundtable/124091",
+    "summary": "(MedPage Today) -- In this exclusive roundtable video from MedPage Today, three expert leaders in the field of bladder cancer discuss the latest research presented at the European Society for Medical Oncology (ESMO) congress. Moderator Matthew...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T18:49:26+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "BP Meds and Microvascular Woes; Stem Cell Heart Patches; Next-Gen LAA Occluder",
+    "url": "https://www.medpagetoday.com/cardiology/generalcardiology/124090",
+    "summary": "(MedPage Today) -- Among second-line drugs used to treat high blood pressure, beta-blockers were linked to a higher risk of microvascular complications, nationwide claims records suggested. (Circulation: Population Health and Outcomes) The epicardial...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T18:40:32+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "The Quest for a Universal Flu Vaccine",
+    "url": "https://www.medpagetoday.com/beyond-diagnosis/vaccines/124089",
+    "summary": "(MedPage Today) -- Following a six-part series earlier this year exploring vaccination and patient communication with Cleveland Clinic infectious disease specialist Donald Dumford III, MD, \"Beyond Diagnosis: Vaccines\" returns for a special two...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T16:58:52+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Good News for GLP-1 Use in Breast Cancer Survivors",
+    "url": "https://www.medpagetoday.com/hematologyoncology/breastcancer/124088",
+    "summary": "(MedPage Today) -- Breast cancer survivors who used GLP-1 receptor agonists for weight loss had a significantly lower risk of disease recurrence or death from any cause, a large retrospective cohort analysis showed. As compared with patients who...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T16:40:26+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Moderate Drinking Tied to Lower Mortality Risk Versus Light Drinking",
+    "url": "https://www.medpagetoday.com/primarycare/dietnutrition/124087",
+    "summary": "(MedPage Today) -- Drinking moderate levels of alcohol over decades was associated with a lower risk of death than drinking at low levels, a prospective Swedish cohort study showed. Compared with people who had 1 g to less than 25 g of alcohol...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T16:05:37+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
+    "url": "https://www.healthcaredive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/876014/",
+    "summary": "The White House policy aide’s return all but ensures, to some analysts, that the FDA will be without a full-time chief for the rest of President Donald Trump’s second term.",
+    "source": "Healthcare Dive - Latest News",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T17:03:00+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "VillageMD sells ‘substantially all’ clinics in final Walgreens breakup",
+    "url": "https://www.healthcaredive.com/news/villagemd-sells-substantially-all-clinics-in-final-walgreens-breakup/875995/",
+    "summary": "NewYork-Presbyterian, Northwell Health and others will take over the primary care network's facilities, closing out Walgreens' $5.2 billion retail health bet.",
+    "source": "Healthcare Dive - Latest News",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T15:49:17+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Oracle Health chairman steps down",
+    "url": "https://www.healthcaredive.com/news/david-feinberg-oracle-health-chairman-steps-down/875967/",
+    "summary": "Dr. David Feinberg, who previously led Cerner and health systems like Geisinger, will transition to an advisory role at the health IT and life sciences company.",
+    "source": "Healthcare Dive - Latest News",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T14:20:30+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Tenor Health’s Pennsylvania hospital turnaround ends in bankruptcy",
+    "url": "https://www.healthcaredive.com/news/tenors-pa-hospital-turnaround-ends-in-bankruptcy/875959/",
+    "summary": "The nonprofit acquired the shuttered Steward Health Care facility last year but couldn’t overcome inherited debt, missed bills and a license revocation.",
+    "source": "Healthcare Dive - Latest News",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-01T13:54:13+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
+    "url": "https://www.fiercehealthcare.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+    "summary": "Sara Brenner, M.D., a MAHA-backed physician who previously served as acting commissioner at the FDA, has been tapped to return to that role as a replacement for Kyle Diamantas.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-02T01:18:26.640258+00:00",
+    "date_str": "Dec 02, 2026"
+  },
+  {
+    "title": "DEA final rule creates long-awaited special registration for telemedicine prescribing of controlled substances",
+    "url": "https://www.fiercehealthcare.com/health-tech/dea-final-rule-creates-special-registration-telemedicine-prescribing-controlled",
+    "summary": "The DEA finalized a long-awaited special registration pathway allowing qualified clinicians to prescribe controlled substances via telehealth without an initial in-person visit, while imposing new registration, record-keeping and monitoring requirements to guard against inappropriate prescribing and diversion.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-02T01:18:26.640310+00:00",
+    "date_str": "Dec 02, 2026"
+  },
+  {
+    "title": "The GLP-1 Bridge program has an awareness problem, survey finds",
+    "url": "https://www.fiercehealthcare.com/regulatory/glp-1-bridge-program-has-awareness-problem-survey-finds",
+    "summary": "The GLP-1 Bridge program offers a path to coverage for seniors, but many still are unaware that it's available, according to a new survey.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-02T01:18:26.640340+00:00",
+    "date_str": "Dec 02, 2026"
+  },
+  {
+    "title": "VillageMD enters agreement to sell ‘substantially’ all operations to strategic partners, including Harbor Health",
+    "url": "https://www.fiercehealthcare.com/retail/villagemd-enters-agreement-sell-substantially-all-operations-strategic-partners-including",
+    "summary": "Some transactions have already closed, with the remainder expected to close in 2026 or 2027.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-02T01:18:26.640376+00:00",
+    "date_str": "Dec 02, 2026"
+  },
+  {
+    "title": "Survey: 54% of queer patients fear being denied care amid anti-LGBTQ+ climate",
+    "url": "https://www.fiercehealthcare.com/providers/outcare-health-survey-gaps-affirming-care-lgbtq-patients-persist",
+    "summary": "Over half of queer patients currently fear being denied care because of who they are, and many say anti-LGBTQ+ rhetoric and policies make them feel unsafe. The report assessed trust and access, surveying patients and providers.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-02T01:18:26.640408+00:00",
+    "date_str": "Dec 02, 2026"
+  },
+  {
+    "title": "After the Signature: What Determines Whether a Post-Acute Partnership Delivers",
+    "url": "https://www.fiercehealthcare.com/sponsored/after-signature-what-determines-whether-post-acute-partnership-delivers",
+    "summary": "For Medicare Advantage plans, choosing a post-acute care partner is a major decision, but it is only the first one.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-02T01:18:26.640437+00:00",
+    "date_str": "Dec 02, 2026"
+  },
+  {
+    "title": "Vance calls on GOP to fight for health care ‘for all’ before a ‘communist’ does",
+    "url": "https://www.politico.com/news/2026/12/01/vance-calls-on-gop-to-fight-for-health-care-for-all-before-a-communist-does-01186960",
+    "summary": "In a speech in Alabama, the vice president blamed Republicans in Congress for shying away from the issue.",
+    "source": "Health Care",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-01T21:08:13+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Vance says GOP 'should have addressed the healthcare crisis' before midterms",
+    "url": "https://thehill.com/homenews/administration/6252637-vance-blames-midterm-loss-health-care/",
+    "summary": "Vice President Vance said on Tuesday Republicans should have focused more on the healthcare crisis “when we had the chance” when talking about how the party lost big in the midterm elections. He recounted an Oval Office meeting where President Trump told “several Republican congressmen” that the health care system needed to be fixed. “And...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-01T23:30:56+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "COVID and flu activity trending upwards with respiratory season underway",
+    "url": "https://thehill.com/policy/healthcare/6252209-respiratory-virus-season-underway/",
+    "summary": "Respiratory virus season appears fully underway as more states report high levels of flu activity and wastewater data indicates high levels of COVID-19 across most of the country. Public data from the Centers for Disease Control and Prevention (CDC) shows that 17 states are currently reporting high or very high levels of flu activity when...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-01T22:40:09+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Medicare open enrollment ends in less than a week: What to know",
+    "url": "https://thehill.com/policy/healthcare/6250358-medicare-open-enrollment-ends-soon-what-to-know/",
+    "summary": "During this period, beneficiaries can review and switch their Medicare health plans and prescription drug coverage.",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-01T16:51:40+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "KIND granola recalled nationwide over possibly life‑threatening allergy risk",
+    "url": "https://thehill.com/policy/healthcare/6250590-kind-granola-recall-peanut-allergy-risk/",
+    "summary": "A popular brand of granola sold at retailers nationwide is being recalled over concerns it may contain undeclared peanuts.",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-01T16:02:26+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
+    "title": "Trump administration names self-described 'MAHA Mom' as acting FDA chief",
+    "url": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/",
+    "summary": "Health and Human Services Secretary Robert F. Kennedy Jr. announced Monday that Dr. Sara Brenner will take over as acting commissioner of the Food and Drug Administration (FDA), two weeks after President Trump withdrew his nominee to permanently lead the agency. Brenner, an ally of Kennedy’s “Make America Healthy Again” (MAHA) movement, is a preventive...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-01T02:26:53+00:00",
+    "date_str": "Dec 01, 2026"
+  },
+  {
     "title": "Doctors Struggle To Save Babies After Parents Refuse Vitamin K",
     "url": "https://kffhealthnews.org/public-health/doctors-struggle-to-save-babies-from-bleeding-out-after-parents-refuse-vitamin-k/",
     "summary": "Doctors are fighting an uphill battle against disinformation about routine vitamin K shots given to newborn babies to spare them a rare but devastating bleeding disorder. In one Michigan hospital, a dedicated effort slowed, but didn’t reverse, a spike in parents’ refusing to allow their babies to receive the medication.",
@@ -1948,455 +2398,5 @@
     "category_slug": "senior-health",
     "date": "2026-11-23T16:32:13+00:00",
     "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "A Doctor's Moment of Thanks",
-    "url": "https://www.medpagetoday.com/opinion/patientcenteredmedicalhome/124005",
-    "summary": "(MedPage Today) -- Instead of my usual column this week, I thought I'd offer a partial list of the things I'm thankful for. As usually happens with this kind of list, there are always things and people we forget to thank. Just think of the Academy...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T16:18:50+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Newer COPD Diagnostic Criteria Highlight Challenges Capturing Subclinical Cases",
-    "url": "https://www.medpagetoday.com/pulmonology/smokingcopd/124006",
-    "summary": "(MedPage Today) -- A new multidimensional diagnostic schema for chronic obstructive pulmonary disease (COPD) performed at least on par with GOLD criteria in a population-based cohort study. While both schemas picked up a similar number of patients...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T16:11:49+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "He Thought It Was a Muscle Strain. Then, Doctors Raced to Save His Leg.",
-    "url": "https://www.medpagetoday.com/casestudies/emergencymedicine/124004",
-    "summary": "(MedPage Today) -- A 50-year-old recreational skier noticed pain in his calf after a collision with another skier, although he was able to ski down the mountain afterward. But an hour later, he presented to the emergency medical center at the base...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T15:40:46+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Stop Washing the Turkey. If You Want a Safe Thanksgiving, Here's What to Do Instead.",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/publichealth/124003",
-    "summary": "(MedPage Today) -- Ready or not, the holidays are here. It's a time when many Americans accustomed to preparing simple meals find themselves responsible for safely serving multi-dish feasts. It's no easy task. Outbreaks of some types of food poisoning...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T15:19:10+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Virginia Reports Young Child Is the State's First Measles Death in 2026",
-    "url": "https://www.medpagetoday.com/pediatrics/generalpediatrics/124002",
-    "summary": "(MedPage Today) -- A young child has died in Virginia after testing positive for measles, officials said, the first deadly case in the state this year. The Virginia Department of Health reported the death Friday, saying only that the child was...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T14:59:25+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "GLP-1 Drugs May Have Benefits for Some Schizophrenia Patients",
-    "url": "https://www.medpagetoday.com/spotlight/schizophrenia/124001",
-    "summary": "(MedPage Today) -- Despite decades of development of antipsychotic treatments, preventing relapse and acute psychiatric crises remains a major challenge in schizophrenia care. Because metabolic disturbances are increasingly recognized as potential...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T14:49:00+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "UnitedHealth Sues the U.S.; Chaos at USPSTF Meeting; Antisemitism in Medical Schools",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124000",
-    "summary": "(MedPage Today) -- Note that some links may require registration or subscription. UnitedHealth Group sued the U.S. government after receiving lower star ratings for its Medicare Advantage plans. (Reuters via AOL) In other legal news, an appeals...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T14:40:44+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Tampa General loses 340B lawsuit against Eli Lilly",
-    "url": "https://www.healthcaredive.com/news/tampa-general-loses-340b-lawsuit-against-lilly-over-data-demands/875497/",
-    "summary": "The judge dismissed the case as tensions rise between hospitals and drugmakers over the latter’s efforts to rein in costs and cut duplicate discounts in the 340B program.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T16:52:51+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Feds unveil portal to track No Surprises disputes",
-    "url": "https://www.healthcaredive.com/news/feds-unveil-portal-to-track-no-surprises-disputes/875472/",
-    "summary": "The government is hoping to streamline the much-maligned arbitration process for out-of-network billing by moving it to a centralized platform where entities can track and manage disputes.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T15:29:33+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "New maternity coding changes are here. Is your hospital ready?",
-    "url": "https://www.healthcaredive.com/spons/new-maternity-coding-changes-are-here-is-your-hospital-ready/874847/",
-    "summary": "New maternity codes recognize team-based care. Four steps hospitals can take before January.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T10:00:00+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Healthcare’s next decade starts now",
-    "url": "https://www.healthcaredive.com/spons/healthcares-next-decade-starts-now/874703/",
-    "summary": "The decisions healthcare leaders make today will shape the next decade of ambulatory care.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-23T10:00:00+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Industry Voices—The case for social prescribing in older adult care",
-    "url": "https://www.fiercehealthcare.com/providers/industry-voices-case-social-prescribing-older-adult-care",
-    "summary": "To truly address the public health epidemic of social isolation among older adults, healthcare providers must be part of the solution, write heads of the Humana Foundation and The John A. Hartford Foundation.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-11-23T17:28:09.024191+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Photon pharmacy marketplace integrated with ChatGPT for clinicians",
-    "url": "https://www.fiercehealthcare.com/health-tech/photon-pharmacy-marketplace-integrated-chatgpt-clinicians",
-    "summary": "The patient experience remains the same through Photon. What is new is where the clinician can write a prescription. Clinicians with a Photon account can draft, review and send prescriptions without leaving ChatGPT.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-11-23T17:28:09.024252+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "How Biotech Upstart Beren Turned a Pharma Failure Into a First-in-Class FDA Approval",
-    "url": "https://medcitynews.com/2026/11/beren-therapeutics-fda-approval-niemann-pick-type-c-lembaz-adrabetadex-cyclodextrin-npc-pbc/",
-    "summary": "FDA approval of Beren Therapeutics’ Lembaz makes it the first therapy for Niemann-Pick disease type C with data showing survival benefit in this rare inherited disorder. The FDA nod is the culmination of a 20-year journey for this molecule, which Beren, a public benefit corporation, plucked from the bankruptcy proceedings of Mallinckrodt. The post How Biotech Upstart Beren Turned a Pharma Failure Into a First-in-Class FDA Approval appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-23T01:38:26+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "7 HLTH 2026 Announcements You Don’t Want to Miss",
-    "url": "https://medcitynews.com/2026/11/7-hlth-2026-announcements-you-dont-want-to-miss/",
-    "summary": "Here are seven notable announcements from the HLTH conference, including from Noom, Teladoc and Apple. The post 7 HLTH 2026 Announcements You Don’t Want to Miss appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-23T00:12:13+00:00",
-    "date_str": "Nov 23, 2026"
-  },
-  {
-    "title": "Orientation Solution Supports New Nurses, Saves Millions at Maryland’s Largest Healthcare System",
-    "url": "https://medcitynews.com/2026/11/orientation-solution-supports-new-nurses-saves-millions-at-marylands-largest-healthcare-system/",
-    "summary": "The University of Maryland Medical system announced that its nurse-designed orientation tool is now available to other health systems. The tool has saved the hospital nearly $4 million in staffing costs since its launch in January 2023. The post Orientation Solution Supports New Nurses, Saves Millions at Maryland’s Largest Healthcare System appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-22T15:00:00+00:00",
-    "date_str": "Nov 22, 2026"
-  },
-  {
-    "title": "When Practicing Clinicians Help Write the Protocol, More Patients Get Access To Novel Therapies",
-    "url": "https://medcitynews.com/2026/11/when-practicing-clinicians-help-write-the-protocol-more-patients-get-access-to-novel-therapies/",
-    "summary": "Many patients never reach a trial because community settings often have less access to referrals than academic centers, where trials are typically based. Community physicians want to bring these therapies to their patients, but current clinical trial design is prohibitive, requiring resources, staffing, or visit structures many community practices don’t have. The post When Practicing Clinicians Help Write the Protocol, More Patients Get Access To Novel Therapies appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-22T14:25:00+00:00",
-    "date_str": "Nov 22, 2026"
-  },
-  {
-    "title": "Meet the young authors! A literacy program inspires kids in South Africa",
-    "url": "https://www.npr.org/2026/11/22/g-s1-154387/books-children-authors-south-africa-literacy",
-    "summary": "South Africa is working to overcome a children's literacy crisis. In one Johannesburg township, a reading club is instilling a love of books in kids — and inspiring them to become authors.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-22T17:34:20+00:00",
-    "date_str": "Nov 22, 2026"
-  },
-  {
-    "title": "'Things Went Even Better Than Expected': What We Heard This Week",
-    "url": "https://www.medpagetoday.com/opinion/what-we-heard/123982",
-    "summary": "(MedPage Today) -- \"Things went even better than expected.\" -- Shaughnessy Naughton, founder and president of 314 Action, on her organization's efforts to help get physicians and scientists elected to Congress. \"The case count is a floor.\"...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-22T21:00:00+00:00",
-    "date_str": "Nov 22, 2026"
-  },
-  {
-    "title": "Are GLP-1s Enabling Disordered Eating?",
-    "url": "https://www.medpagetoday.com/opinion/second-opinions/123986",
-    "summary": "(MedPage Today) -- I often open my obesity medicine visits by asking \"How are you feeling today?\" Today the answer was, \"I feel like the medication is finally working!\" I checked the chart to find that the patient was down 21 pounds in 3 months...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-22T17:00:00+00:00",
-    "date_str": "Nov 22, 2026"
-  },
-  {
-    "title": "El-Sayed would pass Medicare for All as 'TrumpCare': 'I don't really care what it's called'",
-    "url": "https://thehill.com/homenews/senate/6235945-abdul-el-sayed-trumpcare-medicare-all/",
-    "summary": "Sen.-elect Abdul El-Sayed (D-Mich.) on Sunday said he would pass a single-payer healthcare bill — commonly referred to as “Medicare for All” — with the name “TrumpCare,” adding that he does not “really care what it’s called.” During El-Sayed’s interview with NBC News’s “Meet the Press” on Sunday, host Kristen Welker noted that President Trump...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-11-22T21:24:40+00:00",
-    "date_str": "Nov 22, 2026"
-  },
-  {
-    "title": "It's Medicare open enrollment time. Here's what you need to know",
-    "url": "https://www.npr.org/2026/11/22/nx-s1-6036735/medicare-open-enrollment-2027",
-    "summary": "Open enrollment for Medicare runs through Dec. 7, and there are a few different pitfalls people should watch out for this year. Your drug plan or Medicare Advantage plan could be changing a lot.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-22T13:11:04+00:00",
-    "date_str": "Nov 22, 2026"
-  },
-  {
-    "title": "Bayer reaches Roundup settlement that could cost the company billions",
-    "url": "https://www.npr.org/2026/11/21/nx-s1-6049684/roundup-bayer-hodgkins-settlement",
-    "summary": "The money will go to thousands of people who have been or will be diagnosed with non-Hodgkin lymphoma – a blood cancer linked to the herbicide.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-21T20:37:35+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Metformin and Long COVID; Lp(a) Lowering for Cardiovascular Disease",
-    "url": "https://www.medpagetoday.com/podcasts/healthwatch/123985",
-    "summary": "(MedPage Today) -- TTHealthWatch is a weekly podcast from Texas Tech. In it, Elizabeth Tracey, director of electronic media for Johns Hopkins Medicine in Baltimore, and Rick Lange, MD, president of Texas Tech Health El Paso, look at the top medical...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-21T19:00:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "An Insurer Paid Me $6.73 to Save a Teen's Life",
-    "url": "https://www.medpagetoday.com/opinion/second-opinions/123980",
-    "summary": "(MedPage Today) -- In October 2023, a 19-year-old came into the emergency department with a perforated appendix. By the time I got him to the operating room, his abdomen was full of pus. A surgery that normally takes me 15 minutes took an hour...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-21T17:00:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Plastic Surgeon Convicted of Killing Lawyer Is Sentenced to Death",
-    "url": "https://www.medpagetoday.com/surgery/plasticsurgery/123990",
-    "summary": "(MedPage Today) -- A judge in Florida this week sentenced a plastic surgeon to death for killing an attorney in a law office bathroom and then dumping his body in a trash bin in the Everglades, where it was never found. Tomasz Kosowski, MD, killed...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-21T15:00:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Overton's nomination withdrawal means no clear end for FDA leadership vacuum",
-    "url": "https://thehill.com/homenews/administration/6231959-fda-leadership-heidi-overton-nomination-withdrawal/",
-    "summary": "The White House's abrupt withdrawal of Heidi Overton as President Trump's nominee to lead the Food and Drug Administration (FDA) means the agency will remain without stable leadership six months after the former commissioner resigned, leaving industry observers anxious. The Trump administration's last-minute pulling of Overton's nomination caught senators by surprise this week. Sen. Bill Cassidy (R-La.), chair of the Senate Health,...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-11-21T17:00:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Reporters Talk Measles, Pediatric Care, and Democrats’ Post-Election Healthcare Agenda",
-    "url": "https://kffhealthnews.org/on-air/november-21-2026-measles-pediatric-care-democrats-healthcare-agenda/",
-    "summary": "KFF Health News journalists made the rounds on national or local media recently to discuss topical stories. Here’s a collection of their appearances.",
-    "source": "KFF Health News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-21T10:00:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Opinion: When should medical school start?",
-    "url": "https://www.statnews.com/2026/11/21/stat-letters-to-editor-medical-school-pediatric-emergency-care/?utm_campaign=rss",
-    "summary": "STAT readers weigh in on shortening medical school, fixing pediatric emergency care, and more.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-21T12:00:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Opinion: How Kennedy and MAHA could help stop measles",
-    "url": "https://www.statnews.com/2026/11/21/rfk-jr-maha-measles-outbreak-elimination-status-promote-mmr-vaccine/?utm_campaign=rss",
-    "summary": "Kennedy and MAHA say they aren’t anti-vaccine. They can prove it by promoting the MMR vaccine, writes Brinda Adhikari.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-21T09:30:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Philadelphia neonatologist Joanna Parga-Belinkie on keeping babies safe from measles",
-    "url": "https://www.npr.org/2026/11/21/nx-s1-6038857/philadelphia-neonatologist-joanna-parga-belinkie-on-keeping-babies-safe-from-measles",
-    "summary": "Amid ongoing measles outbreaks, Philadelphia neonatologist Joanna Parga-Belinkie talks with NPR's Scott Simon about how she keeps infants too young for the vaccine safe.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-21T12:40:10+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Alzheimer's Test Results Delivered Digitally Didn't Increase Distress",
-    "url": "https://www.medpagetoday.com/meetingcoverage/ctad/123991",
-    "summary": "(MedPage Today) -- Getting Alzheimer's genetic and biomarker results through a digital tool was noninferior to receiving the information during a telehealth appointment, the randomized eSMARTER trial showed. One to 7 days after APOE results were...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-21T13:00:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Democrats want 'Medicare for More.' Then comes the hard part",
-    "url": "https://thehill.com/policy/healthcare/6231776-democrats-expand-medicare-coverage/",
-    "summary": "Democrats are coalescing around a plan to expand Medicare coverage to more Americans when they take control of Congress in January, a consensus policy that could bridge a divide between the party's liberal and moderate wings. Both sides agree that they want to pursue \"Medicare for More\" quickly next year. But as Democrats eye ways...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-11-21T11:00:00+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "STAT+: FDA rejects Capricor Therapeutics’ Duchenne therapy, a decision that was a long time coming",
-    "url": "https://www.statnews.com/2026/11/20/fda-rejects-capricor-duchenne-therapy/?utm_campaign=rss",
-    "summary": "The FDA said it had rejected a cell therapy intended for patients with Duchenne muscular dystrophy developed by Capricor Therapeutics.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-20T23:43:53+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "$3,900 GLP-1 Vacation; 'Dr. Blanche's Dispensary' Scrutinized; Outbreak Hits Cruise",
-    "url": "https://www.medpagetoday.com/endocrinology/obesity/123975",
-    "summary": "(MedPage Today) -- Note that some links may require registration or subscription. A woman opened up about her time at a week-long, $3,900 \"GLP-1 Support Experience\" hosted by an island resort. (Today) The FDA announced the launch of a program...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-20T14:26:45+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "CMS issues Medicare Advantage proposals aimed at boosting competition",
-    "url": "https://www.fiercehealthcare.com/regulatory/cms-issues-medicare-advantage-proposals-aimed-boosting-competition",
-    "summary": "The Trump administration has proposed a slew of changes to Medicare Advantage and Part D designed to \"revitalize care\" in these markets.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-11-21T05:45:48.009007+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Virginia reports first measles-related death of 2026",
-    "url": "https://thehill.com/policy/healthcare/6234958-virginia-child-measles-death-elimination-status/",
-    "summary": "A young child in Virginia died after testing positive for measles, the state's health department said Friday, marking the first death tied to the illness in the state this year. The department said the child was aged 0-4 but declined to share further identifying information, such as vaccination status or other details related to the...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-11-21T04:20:20+00:00",
-    "date_str": "Nov 21, 2026"
-  },
-  {
-    "title": "Democrats Demand Answers From Oz After Delay in $50B Rural Health Awards",
-    "url": "https://kffhealthnews.org/rural-health/rural-health-transformation-fund-delays-democrats-demand-answers-mehmet-oz/",
-    "summary": "Eighteen congressional Democrats are pressing Centers for Medicare & Medicaid Services chief Mehmet Oz for answers about the $50 billion Rural Health Transformation Program after delays to states’ second-year awards. Their letter calls out an “alarming lack of public transparency.”",
-    "source": "KFF Health News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-20T21:50:27+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "Digital Platforms Give Consumers a Map to Navigate New Ways to Access Medicines",
-    "url": "https://medcitynews.com/2026/11/digital-platforms-give-consumers-a-map-to-navigate-new-ways-to-access-medicines/",
-    "summary": "Direct-to-consumer platforms for prescription medicines are growing, but patients need support to use them as part of a broader journey through the healthcare system. Such platforms were the topic of a recent panel discussion at MedCity News’ recent INVEST Digital Health Conference. The post Digital Platforms Give Consumers a Map to Navigate New Ways to Access Medicines appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-20T22:35:06+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "15 Organizations Call on Congress to Address Abuse of Drug Patent System",
-    "url": "https://medcitynews.com/2026/11/15-organizations-call-on-congress-to-address-abuse-of-drug-patent-system/",
-    "summary": "Fifteen consumer advocacy groups urged Congress to reform drug patent laws, arguing pharmaceutical companies exploit them to delay competition and raise prices. The post 15 Organizations Call on Congress to Address Abuse of Drug Patent System appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-20T21:07:04+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "ICE detention of Princeton scientist rattles academia",
-    "url": "https://www.statnews.com/2026/11/20/princeton-researcher-eva-yi-xie-ice-detention-rattles-interational-scholars/?utm_campaign=rss",
-    "summary": "A graduate student who is a scientific researcher at Princeton was detained by ICE while traveling home after presenting at a neuroscience conference.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-20T21:19:27+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "STAT+: Is MAHA’s think tank in the tank? Tax filings show low reserves",
-    "url": "https://www.statnews.com/2026/11/20/maha-institute-tax-filings-rfk-jr-health-agenda-spending/?utm_campaign=rss",
-    "summary": "Tax filings show the MAHA Institute spent more than $1 million in 2025, ending its first year with just $171,000 as events and overhead drained its cash.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-20T20:26:10+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "STAT+: Medicare pilot will test ‘food is medicine’ and other lifestyle programs to counter chronic diseases",
-    "url": "https://www.statnews.com/2026/11/20/kennedy-food-is-medicine-maha-elevate-pilot/?utm_campaign=rss",
-    "summary": "Medicare does not cover many of the lifestyle interventions that could keep people from getting sick in the first place.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-20T19:04:04+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "STAT+: Up and down the ladder: The latest comings and goings",
-    "url": "https://www.statnews.com/pharmalot/2026/11/20/up-and-down-the-ladder-latest-comings-and-goings-jobs-2/?utm_campaign=rss",
-    "summary": "From new hires to departures, promotions and transfers, here are the latest comings and goings in the pharmaceutical industry.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-11-20T15:52:19+00:00",
-    "date_str": "Nov 20, 2026"
-  },
-  {
-    "title": "Court Approves $7.25B Settlement With Bayer Over Claims Roundup Caused Cancer",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/environmentalhealth/123993",
-    "summary": "(MedPage Today) -- Agrochemical maker Bayer will pay up to $7.25 billion over two decades to resolve thousands of claims from U.S. cancer patients asserting the company should have warned people that its popular weedkiller Roundup could cause lymphoma...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-20T22:39:43+00:00",
-    "date_str": "Nov 20, 2026"
   }
 ]
