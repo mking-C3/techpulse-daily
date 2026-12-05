@@ -1,5 +1,85 @@
 [
   {
+    "title": "Journalists Discuss Iowa Lead Detonation, ‘Medicare for All,’ and ACA Open Enrollment",
+    "url": "https://kffhealthnews.org/on-air/december-5-2026-caregiving-m4a-iowa-lead-upf-measles-aca-open-enrollment/",
+    "summary": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-05T10:00:00+00:00",
+    "date_str": "Dec 05, 2026"
+  },
+  {
+    "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
+    "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+    "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-05T10:00:00+00:00",
+    "date_str": "Dec 05, 2026"
+  },
+  {
+    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+    "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-05T10:00:00+00:00",
+    "date_str": "Dec 05, 2026"
+  },
+  {
+    "title": "Tracking Measles Virus Evolution and Transmission; Social Trust and Life Expectancy",
+    "url": "https://www.medpagetoday.com/podcasts/healthwatch/124148",
+    "summary": "(MedPage Today) -- TTHealthWatch is a weekly podcast from Texas Tech. In it, Elizabeth Tracey, director of electronic media for Johns Hopkins Medicine in Baltimore, and Rick Lange, MD, president of Texas Tech Health El Paso, look at the top medical...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-05T19:00:00+00:00",
+    "date_str": "Dec 05, 2026"
+  },
+  {
+    "title": "Medical Educators Want Students to Memorize Less. Will Exams Let Them?",
+    "url": "https://www.medpagetoday.com/opinion/second-opinions/124141",
+    "summary": "(MedPage Today) -- At the Association of American Medical Colleges (AAMC) annual meeting in early November, medical educators began to question which knowledge requirements remain necessary for students to learn in a world with artificial intelligence...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-05T17:00:00+00:00",
+    "date_str": "Dec 05, 2026"
+  },
+  {
+    "title": "What a Transgender Athlete Ban Requiring Girls to Show Medical Proof of Sex May Mean",
+    "url": "https://www.medpagetoday.com/pediatrics/generalpediatrics/124146",
+    "summary": "(MedPage Today) -- Under Washington state's new voter-approved ban on transgender athletes, everyone competing in girls' sports must show medical proof of their sex -- and some doctors say it isn't as easy as it sounds. Initiative 638 passed...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-05T15:00:00+00:00",
+    "date_str": "Dec 05, 2026"
+  },
+  {
+    "title": "Obamacare's new ID rules are so strict people can't sign up",
+    "url": "https://www.politico.com/news/2026/12/05/trump-id-rules-threaten-obamacare-sign-ups-01194495",
+    "summary": "Some enrollees have to upload selfies and join video calls with marketplace agents to get coverage. The process can take hours — or days.",
+    "source": "Health Care",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-05T15:00:00+00:00",
+    "date_str": "Dec 05, 2026"
+  },
+  {
+    "title": "CDC releases measles alert as cases climb",
+    "url": "https://thehill.com/policy/healthcare/6261357-cdc-measles-health-alert-cases-rise/",
+    "summary": "The Centers for Disease Control and Prevention (CDC) issued its first health alert on measles in over a year late Friday as total infections across the country near 7,000. In the notice, the CDC said it recorded a spike in reported cases among people 20 years or older, although younger populations still make up the...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-05T17:59:32+00:00",
+    "date_str": "Dec 05, 2026"
+  },
+  {
     "title": "Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer",
     "url": "https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly/",
     "summary": "Ono Pharmaceutical’s BTK inhibitor Velexbru may now be used as a second-line treatment for primary central nervous system lymphoma (PCNSL). Regulatory approval of the drug gives Ono its third product for the U.S. market, joining two from its 2024 acquisition of Deciphera Pharmaceuticals. The post Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer appeared first on MedCity News .",
@@ -2318,85 +2398,5 @@
     "category_slug": "drug-coverage",
     "date": "2026-12-01T01:08:49.935040+00:00",
     "date_str": "Dec 01, 2026"
-  },
-  {
-    "title": "Doctors shape hospital reputations. AI barely registers, a global survey finds.",
-    "url": "https://www.fiercehealthcare.com/sponsored/doctors-shape-hospital-reputations-ai-barely-registers-global-survey-finds",
-    "summary": "A survey of 2,500 clinicians in 30 countries ranks AI 18th of 20 reputation drivers. Here's what actually moves a hospital's standing with peers.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-01T01:08:49.935057+00:00",
-    "date_str": "Dec 01, 2026"
-  },
-  {
-    "title": "Policy Brief: CMS proposes Medicare integrity rule; HHS awards $47M in MAHA Elevate",
-    "url": "https://www.fiercehealthcare.com/regulatory/policy-brief-cms-proposes-medicare-integrity-rule-hhs-awards-47m-maha-elevate",
-    "summary": "The latest news from CMS and HHS: final HIPAA rule out of HHS, a delay in Medicaid work requirements and more.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-01T01:08:49.935073+00:00",
-    "date_str": "Dec 01, 2026"
-  },
-  {
-    "title": "Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows",
-    "url": "https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/",
-    "summary": "AI voice agents are increasingly being incorporated into healthcare workflows. Now, Innovaccer has announced the integration of its Gravity Voice AI with SpaceXSI’s Grok Voice, with the aim of doing more than just fielding calls and scheduling appointments. The post Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-30T01:20:25+00:00",
-    "date_str": "Nov 30, 2026"
-  },
-  {
-    "title": "4 Notable Health Tech Funding Announcements in November",
-    "url": "https://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/",
-    "summary": "Health tech companies made several major funding announcements in November. Here is a list of some of the biggest funding rounds. The post 4 Notable Health Tech Funding Announcements in November appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-11-29T16:08:00+00:00",
-    "date_str": "Nov 29, 2026"
-  },
-  {
-    "title": "Healthcare's Affordability Problem Runs Deeper Than Insurance",
-    "url": "https://www.medpagetoday.com/opinion/second-opinions/124059",
-    "summary": "(MedPage Today) -- Voters recently sent Washington a message: Life costs too much. Democrats won control of Congress, but winning on affordability is easier than making Americans' doctor's visits, prescriptions, or insurance premiums less expensive...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-29T17:00:00+00:00",
-    "date_str": "Nov 29, 2026"
-  },
-  {
-    "title": "DEA Allowed 1.4 Million Fentanyl Pills to Go Unseized in Major Probe",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/opioids/124035",
-    "summary": "(MedPage Today) -- Federal narcotics agents monitored the fentanyl deal from every angle, staking out the parking lot and lobby of a hotel while a surveillance plane circled overhead. As the buyer arrived at 2:24 p.m. in a white pickup, the agents...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-11-29T15:00:00+00:00",
-    "date_str": "Nov 29, 2026"
-  },
-  {
-    "title": "Pharma lobbyists’ job: Convince Trump and the Democrats not to make a deal",
-    "url": "https://www.politico.com/news/2026/11/29/pharma-drugs-prices-lobbying-most-favored-nation-cantor-01184206",
-    "summary": "Washington’s most powerful health care lobby is on the wrong side of Trump and Democrats’ push to lower drug prices.",
-    "source": "Health Care",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-11-29T19:00:00+00:00",
-    "date_str": "Nov 29, 2026"
-  },
-  {
-    "title": "Khanna says Democrats should 'try everything' to work with Trump on healthcare",
-    "url": "https://thehill.com/policy/healthcare/6246575-khanna-urges-trump-healthcare-cooperation/",
-    "summary": "Rep. Ro Khanna (D-Calif.) on Sunday said Democrats should \"try everything\" to work with President Trump to advance legislation on healthcare. NBC News's \"Meet the Press\" host Kristen Welker asked if the president's openness to work with Democrats on healthcare was \"realistic\" and whether both sides will work together. \"Look, we should try everything because...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-11-29T18:42:31+00:00",
-    "date_str": "Nov 29, 2026"
   }
 ]
