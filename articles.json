@@ -1,5 +1,225 @@
 [
   {
+    "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
+    "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
+    "summary": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-12T10:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+    "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+    "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-12T15:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+    "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+    "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-12T09:30:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
+    "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
+    "summary": "A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-11T09:30:00+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "Opinion: The EPA is abdicating its responsibility to protect children from toxic exposures",
+    "url": "https://www.statnews.com/2026/12/11/epa-childrens-health-parents-pollution-policy/?utm_campaign=rss",
+    "summary": "“What good is teaching parents how to avoid pollution while weakening the standards designed to prevent it?” writes Jeanne Briskin.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-11T09:30:00+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "STAT+: Average health care CEO pay jumps 19% as execs take home a collective $4.3 billion",
+    "url": "https://www.statnews.com/2026/12/11/health-care-affordability-ceo-compensation-tops-4-billion-dollars/?utm_campaign=rss",
+    "summary": "Health care execs are reaping massive personal fortunes — six took home more than $100 million.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-11T09:30:00+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "The new villain in GTA 6 is health care",
+    "url": "https://www.statnews.com/2026/12/11/gta-6-social-commentary-health-care-status-report-alex-hogan/?utm_campaign=rss",
+    "summary": "GTA 6 is a cultural phenomenon. It’s also littered with satire of the U.S. health care system.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-11T09:30:00+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+    "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+    "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-12T10:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+    "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+    "summary": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-12T10:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Treatments for Stroke; Cannabis Use and Falls; Earlier Use of HPV Vaccine",
+    "url": "https://www.medpagetoday.com/podcasts/healthwatch/124250",
+    "summary": "(MedPage Today) -- TTHealthWatch is a weekly podcast from Texas Tech. In it, Elizabeth Tracey, director of electronic media for Johns Hopkins Medicine in Baltimore, and Rick Lange, MD, president of Texas Tech Health El Paso, look at the top medical...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-12T19:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Fatal Events in Lymphoma Trial Cloud Drug's Future",
+    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124255",
+    "summary": "(MedPage Today) -- NEW ORLEANS -- A confirmatory trial for loncastuximab tesirine (Zynlonta) in diffuse large B-cell lymphoma (DLBCL) met its main goal but nonetheless created uncertainty over the drug's future due to an imbalance in toxicity...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-12T18:57:02+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Who Else Was in the Exam Room?",
+    "url": "https://www.medpagetoday.com/opinion/second-opinions/124237",
+    "summary": "(MedPage Today) -- In the neurocritical care unit at UCLA, where I have worked for more than 40 years, a patient's daughter looked across her critically ill mother's bed and said, \"We don't trust you.\" Distrust in my unit is rarely said out loud...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-12T17:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Evidence for Magnesium Supplements' Sleep, Anxiety Claims Doesn't Match the Hype",
+    "url": "https://www.medpagetoday.com/primarycare/alternativemedicine/124220",
+    "summary": "(MedPage Today) -- If people believe some wellness content creators, magnesium supplements are the latest sleep hack for an anxious world. That's on top of claims that magnesium can lower blood pressure, help with anxiety and depression, soothe...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-12T15:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Fixed-Length CLL Combos Go Head-to-Head in Frontline Trial",
+    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124249",
+    "summary": "(MedPage Today) -- NEW ORLEANS -- Early results of a phase III trial that employed a minimal residual disease (MRD)-guided approach may help clinicians choose between initial venetoclax (Venclexta)-containing regimens for chronic lymphocytic...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-12T13:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Pricey Drugs Get Pricier; Cancer Screening Pioneer Dies; Myeloma Drugs' Uses Expand",
+    "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124241",
+    "summary": "(MedPage Today) -- The $480,000 price tag on the new pancreatic cancer pill daraxonrasib (Rasonque) is just the latest sticker shock in the rapidly growing list of pricey drugs that even have some patients and caregivers questioning, \"Is that worth...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-11T19:02:59+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "For Mildly Obstructed COPD, Report Offers Treatment Algorithm",
+    "url": "https://www.medpagetoday.com/pulmonology/smokingcopd/124239",
+    "summary": "(MedPage Today) -- Treating chronic obstructive pulmonary disease (COPD) patients with mild airflow obstruction takes a somewhat different approach than with more advanced disease, according to a report from the GOLD Science Committee. Based on...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-11T17:20:20+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "24 Medical Specialties Ranked by Competitiveness",
+    "url": "https://www.medpagetoday.com/popmedicine/popmedicine/124238",
+    "summary": "(MedPage Today) -- Kevin Jubbal, MD: Which specialty is the hardest to match into? Every doctor has an answer and it's usually their own. But they can't all be right. We ranked all 24 with the latest official NRMP [National Resident Matching...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-11T17:03:40+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "Is the Peer Review System Broken?",
+    "url": "https://www.medpagetoday.com/podcasts/anamnesis/124236",
+    "summary": "(MedPage Today) -- The following is a transcript of the podcast episode: Rachael Robertson: Hey everybody! Welcome to MedPod Today, the podcast series where MedPage Today reporters share deeper insight into the week's biggest healthcare stories...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-11T16:22:01+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "Trials Support Omitting Axillary Treatment in Breast Cancer With Limited Nodal Mets",
+    "url": "https://www.medpagetoday.com/meetingcoverage/sabcs/124235",
+    "summary": "(MedPage Today) -- SAN ANTONIO -- Women who omitted axillary treatment in early breast cancer with limited residual macrometastasis had an axillary recurrence rate similar to treated patients, though statistically not equivalent, a large randomized...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-11T16:14:19+00:00",
+    "date_str": "Dec 11, 2026"
+  },
+  {
+    "title": "Shapiro jabs at CDC, Kennedy on acknowledgement of measles deaths",
+    "url": "https://thehill.com/policy/healthcare/6276790-shapiro-criticizes-kennedy-cdc-measles/",
+    "summary": "Pennsylvania Gov. Josh Shapiro (D) again took shots at Health Secretary Robert F. Kennedy Jr. after the Centers for Disease Control and Prevention (CDC) updated the number of measles deaths nationwide, something Shapiro has criticized the agency for not doing sooner. “The CDC is finally acknowledging what we’ve known all along. Perhaps now Secretary Kennedy...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-12T18:21:29+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Multiple states take health insurance marketplaces offline over 'unusual' cyber activity",
+    "url": "https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/",
+    "summary": "Health care insurance marketplace websites were taken offline in multiple states across the country after a cybersecurity issue on Friday. About nine states’ health insurance websites showed errors or warnings due to “emergency” maintenance on Friday night, according to a report from NBC News. This includes New Jersey, Oregon, Illinois, Minnesota, Georgia and Virginia. The...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-12T16:32:04+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Outside health groups step in as federal measles response draws scrutiny",
+    "url": "https://thehill.com/policy/healthcare/6276160-outside-groups-fill-measles-void/",
+    "summary": "Outside groups are seeking to fill a void by offering their own guidance and recommendations for combatting measles outbreaks as the U.S. nears the end of a year marked by the loss of its elimination status for the disease amid the worst stretch of transmission in over three decades. In the past week, two different...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-12T11:00:00+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
     "title": "In a Post-Election Haze, MAHA’s Path Snarled by Varying Priorities and Identities",
     "url": "https://kffhealthnews.org/elections/maha-movement-midterms-priorities-identities-blur-future-agenda-calley-means-stephen-miller-rfk-jr/",
     "summary": "In the wake of midterm election losses for MAHA-backed candidates, the Make America Healthy Again movement is struggling to stay politically relevant as Democrats claim control of Congress and Trump administration policies fall short of the movement’s hopes.",
@@ -2177,226 +2397,6 @@
     "category": "Medicare News",
     "category_slug": "medicare-news",
     "date": "2026-12-07T10:00:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "The Trends Employers Should Watch in 2027, Per Business Group on Health",
-    "url": "https://medcitynews.com/2026/12/the-trends-employers-should-watch-in-2027-per-business-group-on-health/",
-    "summary": "A new Business Group on Health report outlines employers’ main priorities for 2027, and healthcare costs top the list. The post The Trends Employers Should Watch in 2027, Per Business Group on Health appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-07T22:41:46+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "New Research Shows that Younger Adults Lean on AI for Health Advice",
-    "url": "https://medcitynews.com/2026/12/new-research-shows-that-younger-adults-lean-on-ai-for-health-advice/",
-    "summary": "A new survey shows that younger adults are more likely to turn to AI chatbots or social media for health advice, and that adults of all ages sometimes struggle with knowing when and where to seek medical care. Health systems have an opportunity to meet patients where they’re already looking for health information. The post New Research Shows that Younger Adults Lean on AI for Health Advice appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-07T21:43:41+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Denali Plans FDA Filing for Brain-Penetrating Drug Based on Results in Rare Neuro Disease",
-    "url": "https://medcitynews.com/2026/12/denali-therapeutics-sanfilippo-mps-iii-enzyme-replacement-blood-brain-barrier-dnli/",
-    "summary": "Denali Therapeutics’ zafinofusp alfa reduced levels of a compound that’s a biological sign of Sanfilippo syndrome type A. This enzyme replacement therapy is made with proprietary technology that enables delivery of biologic payloads across the blood-brain barrier. The post Denali Plans FDA Filing for Brain-Penetrating Drug Based on Results in Rare Neuro Disease appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-07T20:16:17+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "What Medical Coding Teaches Every Health System About AI Adoption",
-    "url": "https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/",
-    "summary": "As AI moves into nearly every corner of the hospital, leaders across departments face the same questions: How do we bring our people along? How do we train the next generation? How do we make sure the technology does what it needs to do? The post What Medical Coding Teaches Every Health System About AI Adoption appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-07T14:51:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Applying AI to Actuarial Services in Healthcare",
-    "url": "https://medcitynews.com/2026/12/applying-ai-to-actuarial-services-in-healthcare/",
-    "summary": "[Sponsored] In an interview at the HLTH conference, Arbital Health CEO Brian Overstreet talked about how the company’s AI seeks to make risk analysis in healthcare easier for actuaries and CFOs. The post Applying AI to Actuarial Services in Healthcare appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-07T12:45:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Healthcare Startup Develops Autonomous Care Delivery Tool for Physician Practices",
-    "url": "https://medcitynews.com/2026/12/healthcare-startup-develops-autonomous-care-delivery-tool-for-physician-practices/",
-    "summary": "[Sponsored] GenServe.AI Co-founder Ashish Atreja, MD, MPH, and Chief Growth and Strategy Officer Bryan Hart highlighted some of the company’s milestones and ambitions in an interview at the HLTH conference. The post Healthcare Startup Develops Autonomous Care Delivery Tool for Physician Practices appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-07T12:30:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "STAT+: Public health leaders approve new definition for measles-associated deaths",
-    "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
-    "summary": "A public health group adopted a new standard for what constitutes a death associated with measles, hoping to improve understanding about the disease’s impact.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-08T01:10:34+00:00",
-    "date_str": "Dec 08, 2026"
-  },
-  {
-    "title": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
-    "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
-    "summary": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T19:44:35+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
-    "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
-    "summary": "Eli Lilly shared that its next-gen obesity drug retatrutide led to more weight loss in a head-to-head trial against its blockbuster Zepbound.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T15:07:50+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "STAT+: Pharmalittle: We’re reading about Sanofi ‘lagging,’ GLP-1 telehealth firms cutting corners, and more",
-    "url": "https://www.statnews.com/pharmalot/2026/12/07/sanofi-is-lagging-glp1-telehealth-firms-cutting-corners/?utm_campaign=rss",
-    "summary": "Sanofi is \"lagging,” according to Paulo Fontoura, who took over R&D operations three months ago",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T14:00:12+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "DEA limits kratom derivatives nationally",
-    "url": "https://www.statnews.com/2026/12/07/health-news-dea-limits-kratom-derivatives-nationally/?utm_campaign=rss",
-    "summary": "Federal officials have temporarily designated kratom derivatives 7-OH and MGPI as Schedule I substances when over a certain threshold in a product.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T13:07:22+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Opinion: Six governors: ‘The federal government has abdicated its responsibility’ on measles",
-    "url": "https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss",
-    "summary": "“The federal government abdicated its responsibility” on measles, six governors write.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T09:30:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Opinion: Baby diapers are preventive care. Medicaid should cover them",
-    "url": "https://www.statnews.com/2026/12/07/medicaid-baby-diapers-coverage-preventive-care/?utm_campaign=rss",
-    "summary": "“At wholesale prices, a full year of diapers for a single child runs at about $800,” writes Arsella Burton.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T09:30:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
-    "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-    "summary": "“I am a cautious optimist about the future benefits of AI for medical education and care,” writes Jeffrey Flier.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T09:30:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "STAT+: Inside Ro and Weight Watchers, race for profits is putting patients at risk, clinicians say",
-    "url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/?utm_campaign=rss",
-    "summary": "Two of the most well-known GLP-1 telehealth companies have been cutting costs and loosening clinical standards, current and former clinicians say.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T09:30:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "STAT+: Sanofi races to reinvent itself — and win back investor confidence — as patent cliff looms",
-    "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/?utm_campaign=rss",
-    "summary": "Sanofi’s recent purchase of the biotech Insmed was a sign that the company, facing pressure to reinvent itself, means business.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T09:30:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-    "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-    "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T22:59:54+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
-    "url": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
-    "summary": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T10:00:00+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Infectious disease specialist discusses the risk for measles in adults",
-    "url": "https://www.npr.org/2026/12/07/nx-s1-6065390/infectious-disease-specialist-discusses-the-risk-of-measles-in-adults",
-    "summary": "NPR's Michel Martin speaks with infectious disease specialist and epidemiologist Dr. Celine Gounder about adults that may be at a higher risk for measles.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-07T09:45:21+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Dementia Risk Tied to Subtle Thinking Changes, Even in Healthy Older Adults",
-    "url": "https://www.medpagetoday.com/neurology/dementia/124172",
-    "summary": "(MedPage Today) -- Subtle differences in thinking skills were detected in cognitively unimpaired people, and those differences indicated who was most likely to develop dementia, data from the Atherosclerosis Risk in Communities (ARIC) Neurocognitive...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-07T22:41:43+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "FDA Clears First TMS for Comorbid PTSD and Depression",
-    "url": "https://www.medpagetoday.com/psychiatry/anxietystress/124171",
-    "summary": "(MedPage Today) -- The FDA expanded the indication of BrainsWay's deep transcranial magnetic stimulation (Deep TMS) system to treat major depressive disorder (MDD) and comorbid symptoms associated with post-traumatic stress disorder (PTSD), the...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-07T22:25:27+00:00",
-    "date_str": "Dec 07, 2026"
-  },
-  {
-    "title": "Alcohol Use May Blunt Immunotherapy Effectiveness in Some Cancers",
-    "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124170",
-    "summary": "(MedPage Today) -- Regular alcohol consumption may adversely affect anti-PD-(L)1 immunotherapy in patients with certain types of cancer, a retrospective cohort study suggested. Patients with lung or bladder cancer who self-reported regular alcohol...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-07T22:09:26+00:00",
     "date_str": "Dec 07, 2026"
   }
 ]
