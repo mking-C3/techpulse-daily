@@ -1,5 +1,45 @@
 [
   {
+    "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
+    "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
+    "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-12T22:49:42+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+    "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+    "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-13T10:00:00+00:00",
+    "date_str": "Dec 13, 2026"
+  },
+  {
+    "title": "Trio of Treatments Offers Hope in Sickle Cell Disease",
+    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124257",
+    "summary": "(MedPage Today) -- NEW ORLEANS -- Three distinct therapies demonstrated promising outcomes in patients with sickle cell disease (SCD) at the American Society of Hematology (ASH) annual meeting. First, regular red blood cell (RBC) exchange transfusions...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-12T22:26:01+00:00",
+    "date_str": "Dec 12, 2026"
+  },
+  {
+    "title": "Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare",
+    "url": "https://www.fiercehealthcare.com/health-tech/fabric-notches-6th-acquisition-acquires-virtual-primary-care-provider-plushcare",
+    "summary": "The acquisition advances Fabric's strategy to build a comprehensive, AI-enabled care delivery platform that combines virtual care with ongoing, personalized primary care, executives said.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-13T11:50:03.024929+00:00",
+    "date_str": "Dec 13, 2026"
+  },
+  {
     "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
     "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
     "summary": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances.",
@@ -2358,45 +2398,5 @@
     "category_slug": "drug-coverage",
     "date": "2026-12-08T17:42:14.309669+00:00",
     "date_str": "Dec 08, 2026"
-  },
-  {
-    "title": "Kennedy Jr. says US 'committed to regaining measles elimination status'",
-    "url": "https://thehill.com/policy/healthcare/6266241-rfk-jr-reiterates-measles-elimination/",
-    "summary": "Health Secretary Robert F. Kennedy Jr. reiterated Tuesday the U.S.'s commitment to regaining measles elimination status after losing it for the first time in more than 25 years last month. Centers for Disease Control and Prevention (CDC) Director Erica Schwartz addressed this loss of status during a recent talk at the Center for Strategic and...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-08T17:40:53+00:00",
-    "date_str": "Dec 08, 2026"
-  },
-  {
-    "title": "FDA approves first-ever drug for rare and aggressive brain lymphoma",
-    "url": "https://thehill.com/policy/healthcare/6265019-fda-approval-lymphoma-drug/",
-    "summary": "Until now, patients with recurrent primary central nervous system lymphoma had no FDA-approved treatment designed specifically for their disease. Regulators say a new drug has changed that.",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-08T15:27:31+00:00",
-    "date_str": "Dec 08, 2026"
-  },
-  {
-    "title": "Proposed MAHA school meal plan faces $13 billion price tag concerns",
-    "url": "https://thehill.com/homenews/education/6260444-maha-school-meals-plan-hhs-usda-ultraprocessed-foods/",
-    "summary": "A new proposal for school meals aligned with the \"Make America Healthy Again\" (MAHA) agenda is causing a stir over its price tag. The plan, which aims for less added sugar and more protein in meals while redefining what counts as ultraprocessed food, leaves questions for schools that are already struggling to afford the costs...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-08T11:00:00+00:00",
-    "date_str": "Dec 08, 2026"
-  },
-  {
-    "title": "States Seek New Momentum for Businesses To Pay ‘Fair Share’ of Medicaid",
-    "url": "https://kffhealthnews.org/medicaid/medicaid-employers-pay-fair-share-low-wage-workers-becerra-california-new-jersey/",
-    "summary": "Nearly every state that has tried to get employers to take more responsibility for low-income workers’ healthcare has failed. With budget deficits and federal Medicaid cuts looming, some Democrats in California think it’s still worth a shot.",
-    "source": "KFF Health News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-07T10:00:00+00:00",
-    "date_str": "Dec 07, 2026"
   }
 ]
