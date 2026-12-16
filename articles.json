@@ -1,5 +1,345 @@
 [
   {
+    "title": "Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements",
+    "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/",
+    "summary": "The announcement came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new Affordable Care Act identity verification requirements.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-16T21:50:40+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "What Should Healthcare Leaders Learn from California’s New Workplace Violence Law?",
+    "url": "https://medcitynews.com/2026/12/what-should-healthcare-leaders-learn-from-californias-new-workplace-violence-law/",
+    "summary": "Under the new state law, hospitals will be required to implement automated weapons screenings and maintain security staffing at their main public entrance, emergency department entrance, and labor and delivery entrance. The post What Should Healthcare Leaders Learn from California’s New Workplace Violence Law? appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-16T23:45:00+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Elevance Health Launches Alternative Health Plan",
+    "url": "https://medcitynews.com/2026/12/elevance-health-launches-alternative-health-plan/",
+    "summary": "Elevance Health introduced a new alternative health plan for employers called Clear Choice Flex. The post Elevance Health Launches Alternative Health Plan appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-16T23:17:35+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+    "url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+    "summary": "Alterra Labs introduced a new clinical AI benchmark which found the best performing model — OpenAI’s GPT6.3 Astra — has a pass rate of 47%. The post Report: Frontier AI Models Practicing Medicine Fail Most of the Time appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-16T21:10:16+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "AstraZeneca Enters Rare Obesity Disorders Through $10B Rhythm Pharma Acquisition",
+    "url": "https://medcitynews.com/2026/12/astrazeneca-rare-obesity-rhythm-pharma-acquisition-imcivree-mc4-receptor-rytm-azn/",
+    "summary": "Rhythm Pharmaceuticals brings AstraZeneca an FDA-approved peptide drug for several rare obesity disorders as well as a pipeline of assets in various stages of development for rare obesity indications. Revenue from Rhythm’s assets is expected to offset the decline in sales coming as AstraZeneca’s rare disease drug Ultomiris loses patent protection. The post AstraZeneca Enters Rare Obesity Disorders Through $10B Rhythm Pharma Acquisition appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-16T18:20:50+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
+    "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+    "summary": "After outrage from patients and medical providers, a journal will pull down papers that proposed renaming hypermobile Ehlers-Danlos syndrome.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-16T20:00:54+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "STAT+: Were your 2026 health AI predictions right?",
+    "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+    "summary": "In this edition of AI Prognosis, Brittany Trang looks back at readers' 2026 health AI predictions to see what they got right, and where they missed.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-16T18:26:10+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+    "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+    "summary": "The CDC plan includes a heavy focus on vaccination to curb the U.S. measles outbreak.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-16T18:20:49+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+    "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
+    "summary": "Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from allowing bets on clinical trials and regulatory approvals.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-16T17:07:32+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Vast Majority of Iron Deficiency in Pregnancy Goes Unnoticed, Study Finds",
+    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124324",
+    "summary": "(MedPage Today) -- NEW ORLEANS -- Iron deficiency in pregnancy isn't the exception but rather the norm, and the vast majority of affected women are not being identified by current screening guidelines for ob/gyns, a researcher reported here...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T22:45:57+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Afib Ablation Inches Ahead for the Symptomless in Randomized Trial",
+    "url": "https://www.medpagetoday.com/cardiology/arrhythmias/124323",
+    "summary": "(MedPage Today) -- A small preliminary study provided some promising efficacy and safety data for catheter ablation for asymptomatic atrial fibrillation (Afib or AF). In the ASYM trial, there was a large reduction in the occurrence of atrial tachyarrhythmias...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T22:43:33+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Daylight Saving Time and Health Risks: What a Large U.S. Study Reveals",
+    "url": "https://www.medpagetoday.com/neurology/sleepdisorders/124322",
+    "summary": "(MedPage Today) -- Shifting the clock in spring or fall to follow daylight saving time (DST) policy did not appear to raise the risk of myocardial infarction (MI), stroke, injuries, or a range of other health problems, an analysis of 18.3 million...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T22:34:42+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "More Evidence Links Obesity to Stomach Cancer Risk",
+    "url": "https://www.medpagetoday.com/gastroenterology/gastriccancer/124321",
+    "summary": "(MedPage Today) -- Obesity was associated with a higher risk of stomach cancer, according to a pooled analysis of 21 cohort studies involving over 2 million people. Several measures of obesity were positively associated with total stomach cancer...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T22:19:23+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Single-Agent Bispecific Antibody for R/R Myeloma Improves PFS Versus Combination",
+    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124320",
+    "summary": "(MedPage Today) -- NEW ORLEANS -- The risk of disease progression in relapsed/refractory (R/R) multiple myeloma decreased by almost 60% in patients who received the bispecific antibody elranatamab (Elrexfio) rather than combination therapy, a...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T21:55:46+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Amid Measles Surge, Clinicians Rethink Testing Strategies",
+    "url": "https://www.medpagetoday.com/infectiousdisease/generalinfectiousdisease/124318",
+    "summary": "(MedPage Today) -- For a quarter century, measles was rare enough that most health systems shipped samples to public health labs for testing. But now that cases have surged past 7,800 this year, new testing strategies may be warranted, experts...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T19:44:45+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Neurologic Complications of Sjogren's: When and How to Treat",
+    "url": "https://www.medpagetoday.com/meetingcoverage/acrexpertroundtable/124317",
+    "summary": "(MedPage Today) -- In this exclusive roundtable video from MedPage Today, three rheumatology experts discuss neurologic symptoms in Sjögren's disease, highlighting new research presented at the American College of Rheumatology (ACR) annual...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T19:33:08+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Study Details Sjogren's Disease Real-World Progression",
+    "url": "https://www.medpagetoday.com/spotlight/acr-sjogrens-syndrome/124316",
+    "summary": "(MedPage Today) -- Increasing organ involvement and symptom severity are not uncommon in Sjögren's disease, a prospective registry study indicated, and certain characteristics can identify patients at increased risk. Among 213 patients with...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T18:04:42+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Jailed Doc Wants Trump Pardon; Gov. Rips RFK Jr. on Measles Data; New MAHA Leader",
+    "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124315",
+    "summary": "(MedPage Today) -- A Tennessee gynecologist imprisoned for healthcare fraud and other crimes has hired a lobbyist to help him secure a pardon from President Donald Trump. (Washington Sun) The Trump administration will give higher priority to federal...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T17:48:49+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Americans' Support for Government-Run Healthcare Hits a New High, Gallup Poll Finds",
+    "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124314",
+    "summary": "(MedPage Today) -- Americans' support for government-run healthcare is at a record high, according to a new poll, with Democrats and independents driving the increase. About half of U.S. adults, 53%, in a new West Health-Gallup Center survey say...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T17:41:50+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Tampa General takes another legal swing at Eli Lilly’s 340B conditions",
+    "url": "https://www.healthcaredive.com/news/tampa-general-eli-lilly-340b-lawsuit/886049/",
+    "summary": "The hospital is back in court to fight Lilly’s mandate that providers share more claims data to get 340B discounts. Tampa General’s lawyer says the arrangement seeks broad data access for too little in return.",
+    "source": "Healthcare Dive - Latest News",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T16:39:20+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "US healthcare spending reached $5.7T in 2025, CMS study shows",
+    "url": "https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows",
+    "summary": "Spending on healthcare reached $5.7 trillion in 2025, with the industry accounting for 18.5% of the United States' gross domestic product, according to new federal data.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739090+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "October's tight margins, bad debt burden threaten hospitals' cash reserves",
+    "url": "https://www.fiercehealthcare.com/providers/octobers-tight-margins-bad-debt-burden-threaten-hospitals-cash-reserves",
+    "summary": "Culprits of weak operating margins reported in October—higher expenses on the non-labor side, eroding payer mix and the rising burden of bad debt and charity care services hospitals are shouldering due to policy changes—have been a constant through 2026.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739155+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "UnitedHealth to shift specialty pharmacy, home delivery to Optum Health unit",
+    "url": "https://www.fiercehealthcare.com/payers/unitedhealth-shift-specialty-pharmacy-home-delivery-optum-health-unit",
+    "summary": "Industry giant UnitedHealth Group will shift its specialty pharmacy and home delivery services into its Optum Health unit, it announced as part of an investor event on Tuesday.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739190+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "CMS extends ACA enrollment deadline to Dec. 22",
+    "url": "https://www.fiercehealthcare.com/regulatory/cms-extends-aca-enrollment-deadline-dec-22",
+    "summary": "The Trump administration has quietly extended the deadline for initial sign ups on the Affordable Care Act's exchanges.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739218+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "What is value? One PE investor’s take",
+    "url": "https://www.fiercehealthcare.com/finance/what-value-one-pe-investors-take",
+    "summary": "Evaluating healthcare companies as an investor is no small task. Here's one investor's take on that process.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739249+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Elevance Health launches new, deductible-free employer plan offering",
+    "url": "https://www.fiercehealthcare.com/payers/elevance-health-launches-new-deductible-free-employer-plan-offering",
+    "summary": "Elevance Health is joining the wave of deductible-free alternative health plans with the launch of its new Clear Choice Flex offering.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739281+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Abridge brings traditional dictation, clinical AI together in new desktop tool",
+    "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/abridge-brings-traditional-dictation-clinical-ai-together-new-desktop-tool",
+    "summary": "Clinical AI platform Abridge rolled out a new desktop experience that combines traditional medical dictation, AI-generated clinical notes and an AI-powered clinical assistant into one platform.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739323+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Glimmer Health, Rural Health Hub partner to expand rural chronic pain care access in Texas",
+    "url": "https://www.fiercehealthcare.com/telehealth/glimmer-health-rural-health-hub-partner-expand-rural-chronic-pain-care-access-texas",
+    "summary": "The partnership will allow patients to see pain specialists directly from local clinics via telehealth appointments.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739351+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Portfolio editing may be the next big trend in healthcare M&A: PwC",
+    "url": "https://www.fiercehealthcare.com/finance/portfolio-editing-may-be-next-big-trend-healthcare-ma-pwc",
+    "summary": "As rising costs continue to pressure healthcare organizations, determining the strongest portfolio may become the more effective strategy compared to simply building scale, according to a new report.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739385+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Lawmakers are now turning their focus to health reform. Here are 3 key elements",
+    "url": "https://www.fiercehealthcare.com/payers/lawmakers-are-now-turning-their-focus-health-reform-here-are-3-key-elements",
+    "summary": "Now that lawmakers have pushed through a bill to avoid a government shutdown, focus turns to legislative priorities that were set aside for the stopgap funding bill, including a number of key healthcare provisions.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-16T23:46:09.739417+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Zeldin pledges to work on pesticide reviews 'expeditiously' as EPA could get more time in the farm bill",
+    "url": "https://thehill.com/policy/energy-environment/6286311-epa-zeldin-pesticide-reviews-farm-bill/",
+    "summary": "Environmental Protection Agency (EPA) Administrator Lee Zeldin told reporters Wednesday that he would work to get pesticide reviews done “expeditiously” even as Congress considers giving the agency five extra years to complete them. Zeldin told reporters the agency would complete the reviews “as expeditiously and efficiently as possible.” “I haven’t even kept up with, you...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-16T22:50:22+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Trump administration extends ObamaCare open enrollment deadline",
+    "url": "https://thehill.com/policy/healthcare/6285646-trump-extends-obamacare-deadline/",
+    "summary": "The Trump administration is giving people an extra week to sign up for ObamaCare plans through the federal HealthCare.gov website, amid complaints from lawmakers, brokers and insurers that new identity verification requirements were causing problems. The deadline for coverage that begins Jan. 1 is now Dec. 22, according to the Centers for Medicare and...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-16T19:49:22+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Abortion provider group breaks with allies over Democratic legislation",
+    "url": "https://thehill.com/policy/healthcare/6285319-abortion-rights-groups-split-democrats/",
+    "summary": "The National Abortion Federation (NAF) is breaking with other major reproductive rights groups and opposing Democratic legislation to guarantee access to abortion, arguing it doesn't go far enough. The announcement from the NAF, which represents abortion providers, shows cracks in the abortion rights movement that could complicate efforts to take advantage of new Democratic majorities...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-16T18:44:59+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Mental health ratings mired below pre-COVID levels: Survey",
+    "url": "https://thehill.com/policy/healthcare/6284909-gallup-poll-us-mental-health/",
+    "summary": "A new poll shows Americans' self-assessments of their mental health are mired at levels worse than before the 2020 COVID-19 pandemic. The Gallup poll released Wednesday and conducted in partnership with the West Health-Gallup Center on Healthcare in America found that 31 percent of respondents described their mental health or emotional well-being as \"excellent.\" The...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-16T17:25:18+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
     "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
     "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
     "summary": "Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major hospital systems that don’t meet price limits set by the state.",
@@ -2057,346 +2397,6 @@
     "category": "Medicare News",
     "category_slug": "medicare-news",
     "date": "2026-12-10T19:38:13+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Prior Authorization Is Moving Into the Order Screen — Who Owns It There?",
-    "url": "https://medcitynews.com/2026/12/prior-authorization-is-moving-into-the-order-screen-who-owns-it-there/",
-    "summary": "CMS-0057-F puts the legal obligation on payers, but the working system spans three organizations. The post Prior Authorization Is Moving Into the Order Screen — Who Owns It There? appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-10T14:52:00+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending",
-    "url": "https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss",
-    "summary": "State regulators are pushing major insurers and a hospital system to limit costs.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T22:51:21+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-    "url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/?utm_campaign=rss",
-    "summary": "Prevention of heart disease can start even before birth and should continue into old age, medical societies announced in a major overhaul of guidelines.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T19:00:00+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "STAT+: Warren Buffett called health care an economic ‘tapeworm.’ He couldn’t stop it",
-    "url": "https://www.statnews.com/2026/12/10/warren-buffett-healthcare-costs-joint-project-dimon-bezos-haven/?utm_campaign=rss",
-    "summary": "A look at what happened when Buffett teamed up with Jamie Dimon and Jeff Bezos to try and tame runaway health care costs.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T18:06:54+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "STAT+: Democrats to target insurance execs",
-    "url": "https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss",
-    "summary": "Key lawmakers plan to call health insurance execs in for hearings, and a government shutdown looms.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T15:54:05+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "STAT+: Biotech’s year of magical thinking held paradoxes and volatility",
-    "url": "https://www.statnews.com/2026/12/10/biotechs-year-of-magical-thinking-held-paradoxes-and-volatility/?utm_campaign=rss",
-    "summary": "It’s been a paradoxical year for biotech: The XBI is up 31%, but many institutional investors are still reeling from the market’s volatility. What now?",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T15:30:50+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
-    "url": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/?utm_campaign=rss",
-    "summary": "Voyager Therapeutics’ tau-targeting Alzheimer’s drug missed a key endpoint in an early-stage trial, prompting it to discontinue development.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T15:01:32+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
-    "url": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
-    "summary": "In this edition: Officials wrestle with overlapping AI regulations, a chat with FDA's new technology chief, and warning letters over GLP-1 marketing.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T14:33:40+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "STAT+: Pharmalittle: We’re reading about Sanofi R&D cuts, a Novartis CAR-T controversy, and more",
-    "url": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/?utm_campaign=rss",
-    "summary": "Novartis believes three deaths in studies of its CAR-T therapy for autoimmune conditions may have been caused by interactions with immunosupressants",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T14:29:52+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
-    "url": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
-    "summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17 billion.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T23:03:20+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-    "url": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-    "summary": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T22:00:00+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-    "url": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-    "summary": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh out loud.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-10T19:01:50+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "First Generic Progesterone Vaginal Gel Approved for Infertility",
-    "url": "https://www.medpagetoday.com/endocrinology/infertility/124229",
-    "summary": "(MedPage Today) -- The FDA on Thursday approved the first generic progesterone vaginal gel, 8%, for infertile women with progesterone deficiency undergoing assisted reproductive technology (ART) treatment. Applied via a prefilled, single-use applicator...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T22:39:05+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "As Congress Vows to Probe Drugmakers, States Move Ahead With Drug Price Regulation",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/healthpolicy/124228",
-    "summary": "(MedPage Today) -- As Congress investigates the Trump administration's drug pricing deals, with lawmakers seeking details on the \"most favored nation\" and TrumpRx arrangements, states are continuing their efforts to lower drug prices, including...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T22:36:34+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Stem Cell Clinic Warned by FDA",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/publichealth/124227",
-    "summary": "(MedPage Today) -- The FDA sent a warning letter to a Georgia stem cell and wellness company that, about a decade ago, was at the center of a lawsuit brought by a woman who said she went blind after getting stem cell injections there. FDA's Center...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T21:51:25+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Even Normoalbuminuria Linked to Worse Outcomes in Chronic Kidney Disease",
-    "url": "https://www.medpagetoday.com/nephrology/generalnephrology/124225",
-    "summary": "(MedPage Today) -- Higher urine albumin-to-creatinine ratio (ACR) levels within the so-called normoalbuminuria range -- normal to mildly elevated -- were linked to worse clinical outcomes in patients with chronic kidney disease (CKD), a nationwide...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T21:00:45+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Mystery Respiratory Illness? MD on Mindy Kaling's GLP-1 Reveal; Light Show in the OR",
-    "url": "https://www.medpagetoday.com/popmedicine/popmedicine/124223",
-    "summary": "(MedPage Today) -- The following contains links to social media websites including Bluesky, X, TikTok, Instagram, Facebook, and LinkedIn. Is there a mystery illness going around? \"The short answer is no,\" said epidemiologist Katelyn Jetelina...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T20:04:17+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Monitoring Treatment Response and Progression in Advanced Prostate Cancer",
-    "url": "https://www.medpagetoday.com/beyond-diagnosis/mcspc/124222",
-    "summary": "(MedPage Today) -- In \"Beyond Diagnosis: Metastatic Castration-Sensitive Prostate Cancer,\" Cleveland Clinic oncologist Christopher Wee, MD, and host John Mangels discuss how clinicians can guide patients through the growing complexities of treatment...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T19:27:47+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Lifestyle Rules in Baby's First Cardiovascular Disease Prevention Guideline",
-    "url": "https://www.medpagetoday.com/cardiology/prevention/124219",
-    "summary": "(MedPage Today) -- The American guidelines for primary prevention of cardiovascular disease (CVD) got an overhaul with lifestyle recommendations now starting in infancy, while adults also got strong messaging against drinking and vaping. In the...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T19:00:00+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Potentially Practice-Changing Results in Early Breast Cancer",
-    "url": "https://www.medpagetoday.com/meetingcoverage/sabcs/124221",
-    "summary": "(MedPage Today) -- SAN ANTONIO -- Women with early HER2-positive breast cancer undetectable after chemotherapy and anti-HER2-based therapy may be able to avoid surgery, according to a single-arm confirmatory study from Japan. Among nearly 200...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T18:56:45+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Jacky Liang's Murder May Be a Turning Point for Asian Mental Health",
-    "url": "https://www.medpagetoday.com/opinion/second-opinions/124218",
-    "summary": "(MedPage Today) -- I'd heard my father's stories of racism -- how they called his mother \"Chinese pig\" as she picked up their trash when Hong Kong was still a British protectorate, the surprised indignance on some faces when they realized he...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T16:34:59+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Doc Killed in Clinic; Coworker Hospital Assault? Disturbing Charges for Nurse",
-    "url": "https://www.medpagetoday.com/special-reports/features/124217",
-    "summary": "(MedPage Today) -- Kerry Willis, MD, was shot and killed inside his North Carolina clinic last week. Authorities say the suspect died from a self-inflicted gunshot wound and had an established relationship with the practice. (News 12) A Florida...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T16:15:14+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "FTC to allow Cencora-EyeSouth merger, with carve-out",
-    "url": "https://www.healthcaredive.com/news/ftc-to-allow-cencora-eyesouth-merger-with-carve-out/876976/",
-    "summary": "The FTC’s order prevents Cencora from buying EyeSouth’s retina practices in Houston and Miami — though it clears the way for the drug distributor to snap up hundreds of other locations across the U.S.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T16:37:12+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Cotiviti rebrands to Structure Health, targets waste in healthcare",
-    "url": "https://www.healthcaredive.com/news/cotiviti-rebrands-to-structure-health-targets-waste-in-healthcare/876925/",
-    "summary": "The new name and look for the healthcare payment accuracy and data analytics company reflect its push into risk adjustment, interoperability and quality improvement capabilities, CEO Ric Sinclair said.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-10T15:58:00+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Humana forecasts 2027 earnings above estimates, targets double-digit growth after 2028",
-    "url": "https://www.fiercehealthcare.com/payers/humana-expects-2027-earnings-top-estimates-projects-growth-2028-and-beyond",
-    "summary": "Humana forecast 2027 adjusted earnings of at least $20 per share Thursday, above Wall Street estimates, and is targeting at least $42 for 2028. The insurer is also aiming for 11% to 15% annual growth beyond that as Medicare Advantage recovers from years of cost pressure.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-11T08:54:54.961825+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Individual market enrollment down 21% as of September: KFF",
-    "url": "https://www.fiercehealthcare.com/payers/individual-market-enrollment-down-21-september-kff",
-    "summary": "Enrollment in individual market plans fell by 21% from September 2025 to September 2026, according to a new report.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-11T08:54:54.961879+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Stellarus rolls out marketplace to help health plans adopt new technologies",
-    "url": "https://www.fiercehealthcare.com/health-tech/stellarus-rolls-out-marketplace-health-plans",
-    "summary": "Health tech company Stellarus launched a marketplace designed to help health plans more easily access and deploy innovative healthcare solutions.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-11T08:54:54.961904+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Medscape expands clinical AI to help doctors navigate conflicting evidence",
-    "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/medscape-expands-clinical-ai-help-doctors-navigate-conflicting-evidence",
-    "summary": "Medscape is expanding its clinical AI platform with a new capability called Gray Areas, designed to help physicians navigate conflicting medical evidence and uncertain treatment decisions.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-11T08:54:54.961958+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "AI health insurer Antidote Health banks $200M funding round, hits $1.2B valuation",
-    "url": "https://www.fiercehealthcare.com/finance/health-insurer-antidote-health-banks-200m-funding-round-hits-12b-valuation",
-    "summary": "Its services currently cover individuals in Arizona and Ohio—with small group coverage in Arizona—with plans to expand into Georgia and Texas in plan year 2027.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-11T08:54:54.961991+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Infinitus debuts AI chat agents for pharma brands, health plans",
-    "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/infinitus-debuts-ai-chat-agents-pharma-brands-health-plans",
-    "summary": "Both Infinitus chat and voice agents operate through the same platform, which the company says shares guardrails and data to create a more connected experience.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-11T08:54:54.962014+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Ascertain lands $24M to scale agentic AI for healthcare administrative work",
-    "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ascertain-lands-24m-scale-agentic-ai-healthcare-administrative-work",
-    "summary": "Ascertain secured $24 million in new funding to expand its agentic AI platform for automating complex healthcare administrative workflows, including prior authorizations, referrals and eligibility verification.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-11T08:54:54.962037+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "House unveils standalone health package, eyes vote next week",
-    "url": "https://thehill.com/homenews/house/6273609-house-releases-health-package-shutdown-deadline/",
-    "summary": "The House released Thursday evening the text of its standalone health package, which largely mirrors the provisions included in the Senate’s version released earlier this week. The bipartisan package includes provisions to boost transparency around healthcare prices, enact electronic prior authorization requirements and implement payment reforms for pharmacy benefit managers. House Majority Leader Steve Scalise (R-La.)...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-11T01:19:19+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Health insurance enrollment fell 21 percent year over year: KFF",
-    "url": "https://thehill.com/policy/healthcare/6273406-aca-enrollment-plunges-subsidies-expire/",
-    "summary": "Individual market health insurance enrollment fell more than 20 percent last year, a new report shows, a steep drop as Affordable Care Act (ACA) subsidies expired at the start of this year. A KFF study shows a 21 percent decline in enrollment year over year in the individual health insurance market — people who choose...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-10T22:50:29+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "Paul releases more than 1,000 messages between Fauci, special assistant",
-    "url": "https://thehill.com/homenews/senate/6273015-paul-releases-fauci-messages/",
-    "summary": "Sen. Rand Paul (R-Ky.) on Wednesday released more than 1,000 messages between Anthony Fauci, the country’s top infectious disease doctor during the COVID-19 pandemic, and his special assistant Patricia Conrad, which Paul alleges is proof that Fauci erased government records. The documents include several communications between Fauci and Conrad, including personal messages commenting on each...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-10T21:05:48+00:00",
     "date_str": "Dec 10, 2026"
   }
 ]
