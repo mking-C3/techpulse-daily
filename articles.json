@@ -1,5 +1,65 @@
 [
   {
+    "title": "Study Questions Benefits of Tamiflu in Critically Ill Flu Patients",
+    "url": "https://www.medpagetoday.com/criticalcare/generalcriticalcare/124319",
+    "summary": "(MedPage Today) -- The antiviral oseltamivir (Tamiflu) was ineffective in critically ill patients with influenza, and may even cause harm, data from the REMAP-CAP randomized adaptive platform trial suggested. Participants were assigned to receive...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T23:30:00+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Simple Reminders Insufficient for Getting Older Women Up and Moving Enough",
+    "url": "https://www.medpagetoday.com/cardiology/generalcardiology/124313",
+    "summary": "(MedPage Today) -- Low-effort messaging was not the way to get older women moving and improving their cardiovascular health, a large randomized trial found. Testing a low-intensity intervention designed to motivate women ages 66 and older to increase...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T17:30:52+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Tennessee Prepares to Test Drugs Used on Christa Pike but Wants Supplier Kept Secret",
+    "url": "https://www.medpagetoday.com/publichealthpolicy/ethics/124312",
+    "summary": "(MedPage Today) -- Tennessee officials are prepared to test the lethal drugs used in Christa Pike's failed execution, but they worry that turning over the vials will disclose the state's pentobarbital supplier, an attorney for the state argued...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T17:20:23+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Anti-VEGF Injections for Retinal Disease Linked to Hypertension Risk",
+    "url": "https://www.medpagetoday.com/ophthalmology/generalophthalmology/124311",
+    "summary": "(MedPage Today) -- Anti-VEGF treatment for retinal disease had a significant association with new-onset hypertension in non-diabetic patients, according to a large retrospective study. The data showed a 32% higher risk of new hypertension among...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T17:00:54+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "The Day We Became Useless",
+    "url": "https://www.medpagetoday.com/opinion/second-opinions/124310",
+    "summary": "(MedPage Today) -- Earlier this month, while Angelenos and medical students were weathering a storm that triggered a state of emergency in California, a debate sparked up surrounding the responsibilities of a medical student. A screenshot of the...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-16T16:58:27+00:00",
+    "date_str": "Dec 16, 2026"
+  },
+  {
+    "title": "Current Health raises $17M to scale AI platform for advanced cancer therapies",
+    "url": "https://www.fiercehealthcare.com/health-tech/current-health-raises-17m-scale-ai-platform-advanced-cancer-therapies",
+    "summary": "Eighteen months since co-founder Christopher McGhee reacquired Current Health from Best Buy, the company secured $17 million to expand its advanced therapy monitoring business.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-17T04:45:39.278515+00:00",
+    "date_str": "Dec 17, 2026"
+  },
+  {
     "title": "Trump Administration Extends Obamacare Enrollment After Complaints About New ID Requirements",
     "url": "https://kffhealthnews.org/insurance/obamacare-aca-marketplace-deadlines-extended-open-enrollment-new-identity-rules/",
     "summary": "The announcement came after lawmakers as well as industry and consumer groups warned that customers were having trouble navigating new Affordable Care Act identity verification requirements.",
@@ -2338,65 +2398,5 @@
     "category_slug": "industry-news",
     "date": "2026-12-11T23:31:09+00:00",
     "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "CDC updates measles death count to 17, matches state reporting",
-    "url": "https://thehill.com/policy/healthcare/6275932-cdc-updates-measles-death-tally/",
-    "summary": "The Centers for Disease Control and Prevention (CDC) updated Friday its tally of U.S. measles deaths to 17, officially recognizing state health departments' counts and backing down from a political fight over the definition of a death from the disease. The agency’s total lagged behind what states have reported all year — ever since Pennsylvania...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-11T21:58:15+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "30 states plus DC push back federal Medicaid work requirements to July",
-    "url": "https://thehill.com/policy/healthcare/6275865-states-delay-medicaid-work-requirements/",
-    "summary": "A majority of Medicaid expansion states along with Washington, D.C., have decided to delay until July the removal of people removing from Medicaid if they fail to meet federal Medicaid work requirements next year. Thirty states across the country, including California, Oregon, Arizona, Massachusetts and New York, have opted to take advantage of a...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-11T21:26:47+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Democrats rip USDA school meals plan for SNAP cuts",
-    "url": "https://thehill.com/homenews/education/6274461-usda-school-meals-plan-snap-cuts/",
-    "summary": "House Democrats chastised the U.S. Department of Agriculture's (USDA) proposed rule that would kick an estimated 6.3 million Americans off the Supplemental Nutrition Assistance Program (SNAP), affecting free school meals for nearly 2 million students. Their letter to the USDA, led by House Committee on Education and Workforce ranking member Bobby Scott (Va.) and signed by all Democrats...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-11T15:25:31+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Climate change health risks growing, review of 400 studies finds",
-    "url": "https://thehill.com/policy/energy-environment/6274083-climate-change-health-risks-study/",
-    "summary": "Researchers found stronger evidence linking climate change to illnesses, mental health problems and extreme weather-related injuries since the EPA's original assessment.",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-11T14:07:19+00:00",
-    "date_str": "Dec 11, 2026"
-  },
-  {
-    "title": "Aetna Announces Offerings to Advance Autism Care",
-    "url": "https://medcitynews.com/2026/12/aetna-announces-offerings-to-advance-autism-care/",
-    "summary": "Aetna will expand autism care in 2027 through faster diagnoses and personalized support. The post Aetna Announces Offerings to Advance Autism Care appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-10T22:44:03+00:00",
-    "date_str": "Dec 10, 2026"
-  },
-  {
-    "title": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
-    "url": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
-    "summary": "Medscape is launching Gray Areas as part of its clinical search AI platform to help providers navigate clinical pathways when the underlying evidence is not clear-cut. The post New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-10T19:38:13+00:00",
-    "date_str": "Dec 10, 2026"
   }
 ]
