@@ -1,5 +1,135 @@
 [
   {
+    "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+    "url": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+    "summary": "Introducing themselves as the Wizard, Dorothy, Scarecrow, and other characters at an August conference, TennCare officials and Deloitte executives described a fantastical AI future for Medicaid. “We hope to eventually be comfortable enough to get to use AI to make eligibility decisions,” one Tennessee official said.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-18T10:00:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "On Democrats’ To-Do List: Turn Promises Into Health Policy",
+    "url": "https://kffhealthnews.org/insurance/health-hub-democrats-to-do-list-health-policy-congress/",
+    "summary": "Many of the Democrats headed to Congress in January campaigned on improving healthcare availability. How will they use their new power to make good on their promises? Washington health policy reporter Amanda Seitz joined WAMU’s “Health Hub” on Dec. 16 to preview lawmaker and constituent priorities for the 120th Congress.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-18T10:00:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "Democrats Who Hyped ‘Medicare for All’ Now Face Financial and Political Hurdles",
+    "url": "https://kffhealthnews.org/health-care-costs/medicare-for-all-m4a-democrats-midterms-legislation-obstacles/",
+    "summary": "After big midterm election gains, Democrats face pressure to expand government health coverage. Republicans, the health industry, and financial constraints stand in the way.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-18T10:00:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "Immigrant Families Fear Seeking Medical Care, Creating a Children’s Health Crisis",
+    "url": "https://kffhealthnews.org/race-and-health/immigrant-parent-fears-avoiding-medical-care-for-kids-children-ice-detentions/",
+    "summary": "The Trump administration’s immigration crackdown has made some parents afraid to seek medical care for their kids. Families fear that they’ll be arrested on their way to the doctor’s office or emergency room, or that health officials could share their whereabouts with ICE.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-18T10:00:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+    "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+    "summary": "“We still judge mental health coverage by whether a claim was paid, not whether a patient improved or crises were averted,” writes Patrick J. Kennedy.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-18T09:30:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+    "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+    "summary": "Patients use chatbots to read their medical scans — but there are dangers here, a radiologist writes.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-18T09:30:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+    "url": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+    "summary": "At an international machine learning conference, researchers underscore that AI agents struggle at understanding science.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-18T09:30:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "‘We have to fly off island for radiation and chemotherapy’",
+    "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/?utm_campaign=rss",
+    "summary": "HONOLULU — Distance has always been one of the greatest obstacles for rural cancer patients. For Hawai‘i, the ocean geography takes that to another level. Honolulu serves as a medical…",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-18T09:30:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+    "url": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/?utm_campaign=rss",
+    "summary": "For cancer patients in Hawaiʻi, a dire lack of clinical trials is compounded by a severe physician shortage. A new center for early-phase research aims to bring relief.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-18T09:30:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "How influencers twisted the ‘sunscreen paradox’ into a false cancer scare",
+    "url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/?utm_campaign=rss",
+    "summary": "A claim that sunscreen causes skin cancer went viral this summer, but social media influencers distorted the findings of a legitimate study, sowing confusion.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-18T09:30:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+    "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+    "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-18T10:00:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "How to manage stress over the holidays?",
+    "url": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
+    "summary": "The holiday season can bring joy, and stress. Two psychologists offer advice for how to weather this time of the year.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-18T09:10:37+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
+    "title": "‘You’ve got to be responsible’: Republicans tire of Josh Hawley’s tactics",
+    "url": "https://www.politico.com/news/2026/12/18/josh-hawley-healthcare-bill-cassidy-abortion-president-01219793",
+    "summary": "The Missouri Republican is going to great lengths to antagonize fellow GOP senators. He’s also pondering a presidential run.",
+    "source": "Health Care",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-18T09:55:00+00:00",
+    "date_str": "Dec 18, 2026"
+  },
+  {
     "title": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits",
     "url": "https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/",
     "summary": "Smirk Health’s seed round included support from Stand Together Ventures Lab, City Light Capital, Stellar Fund, Plug and Play and Brainstorm Ventures. The post Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits appeared first on MedCity News .",
@@ -2268,135 +2398,5 @@
     "category_slug": "senior-health",
     "date": "2026-12-13T21:39:56+00:00",
     "date_str": "Dec 13, 2026"
-  },
-  {
-    "title": "'It's Much Higher Than 20% Right Now': What We Heard This Week",
-    "url": "https://www.medpagetoday.com/opinion/what-we-heard/124240",
-    "summary": "(MedPage Today) -- \"There's a really good bet that it's much higher than 20% right now, if not the majority of all COVID in the U.S.\" -- Scott Roberts, MD, of Yale School of Medicine in New Haven, Connecticut, on the spread of the new COVID variant...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-13T21:00:00+00:00",
-    "date_str": "Dec 13, 2026"
-  },
-  {
-    "title": "Progression Slowed by 50% in R/R Myeloma With Novel Combination Regimen",
-    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124259",
-    "summary": "(MedPage Today) -- NEW ORLEANS -- Patients with relapsed/refractory multiple myeloma lived twice as long without disease progression when they received a new type of targeted therapy plus two existing drugs, a large randomized trial showed....",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-13T20:20:18+00:00",
-    "date_str": "Dec 13, 2026"
-  },
-  {
-    "title": "The Unspoken Realities of Physician Health Programs",
-    "url": "https://www.medpagetoday.com/opinion/second-opinions/124234",
-    "summary": "(MedPage Today) -- In medical school, while writing an article about management of addiction among physicians with substance use disorder (SUD), I learned about Physician Health Programs (PHPs). PHPs are designed to provide \"confidential assessment...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-13T17:00:00+00:00",
-    "date_str": "Dec 13, 2026"
-  },
-  {
-    "title": "12 GOP-Led States Press Ahead With Medicaid Work Rules Despite Option for Delay",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/medicaid/124256",
-    "summary": "(MedPage Today) -- A dozen Republican-led states are forging ahead with new Medicaid work requirements for some adults, eschewing an opportunity from President Donald Trump's administration to delay enforcement for 6 months. Federal law requires...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-13T15:00:00+00:00",
-    "date_str": "Dec 13, 2026"
-  },
-  {
-    "title": "Chemo-Free Regimen Touted as 'New Global Standard' in Mantle Cell Lymphoma",
-    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124258",
-    "summary": "(MedPage Today) -- NEW ORLEANS -- The chemotherapy-free combination of the BTK inhibitor zanubrutinib (Brukinsa) plus rituximab toppled a standard-of-care regimen for previously untreated mantle cell lymphoma (MCL) in a randomized trial. Over...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-13T14:27:27+00:00",
-    "date_str": "Dec 13, 2026"
-  },
-  {
-    "title": "STAT+: At ASH, excitement over Beam’s sickle cell candidate and advances in multiple myeloma",
-    "url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/?utm_campaign=rss",
-    "summary": "The ASH meeting kicked off with promising data on Beam's sickle cell therapy and a debate over whether multiple myeloma might be considered curable.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-12T22:49:42+00:00",
-    "date_str": "Dec 12, 2026"
-  },
-  {
-    "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
-    "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-    "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-13T10:00:00+00:00",
-    "date_str": "Dec 13, 2026"
-  },
-  {
-    "title": "Trio of Treatments Offers Hope in Sickle Cell Disease",
-    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124257",
-    "summary": "(MedPage Today) -- NEW ORLEANS -- Three distinct therapies demonstrated promising outcomes in patients with sickle cell disease (SCD) at the American Society of Hematology (ASH) annual meeting. First, regular red blood cell (RBC) exchange transfusions...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-12T22:26:01+00:00",
-    "date_str": "Dec 12, 2026"
-  },
-  {
-    "title": "Fabric notches 6th acquisition, acquires virtual primary care provider PlushCare",
-    "url": "https://www.fiercehealthcare.com/health-tech/fabric-notches-6th-acquisition-acquires-virtual-primary-care-provider-plushcare",
-    "summary": "The acquisition advances Fabric's strategy to build a comprehensive, AI-enabled care delivery platform that combines virtual care with ongoing, personalized primary care, executives said.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-13T11:50:03.024929+00:00",
-    "date_str": "Dec 13, 2026"
-  },
-  {
-    "title": "Journalists Assess Healthcare Costs, Your Measles Risk, and a Maternal Health Deficit",
-    "url": "https://kffhealthnews.org/on-air/december-12-2026-high-healthcare-costs-measles-maternal-health/",
-    "summary": "KFF Health News journalists made the rounds on national and local media recently to discuss topical stories. Here’s a collection of their appearances.",
-    "source": "KFF Health News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-12T10:00:00+00:00",
-    "date_str": "Dec 12, 2026"
-  },
-  {
-    "title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
-    "url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
-    "summary": "A one-time therapy from Beam Therapeutics that uses CRISPR gene editing eliminated episodes of severe pain in people with sickle cell disease in a key study.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-12T15:00:00+00:00",
-    "date_str": "Dec 12, 2026"
-  },
-  {
-    "title": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
-    "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
-    "summary": "Experts in multiple myeloma say a new definition of \"cure\" is \"something we had all been wishing, dreaming, hoping about.\"",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-12T09:30:00+00:00",
-    "date_str": "Dec 12, 2026"
-  },
-  {
-    "title": "Opinion: Proposed changes to hypermobile Ehlers-Danlos syndrome diagnosis are another slap in the face to patients",
-    "url": "https://www.statnews.com/2026/12/11/hypermobile-ehlers-danlos-syndrome-heds-rename-research-advocacy/?utm_campaign=rss",
-    "summary": "A new name won’t help hypermobile Ehlers-Danlos patients, write two doctors — including one with hEDS.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-11T09:30:00+00:00",
-    "date_str": "Dec 11, 2026"
   }
 ]
