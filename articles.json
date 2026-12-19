@@ -1,5 +1,35 @@
 [
   {
+    "title": "30 Years of Statin Data; Cooling Saline for Thrombectomy",
+    "url": "https://www.medpagetoday.com/podcasts/healthwatch/124354",
+    "summary": "(MedPage Today) -- TTHealthWatch is a weekly podcast from Texas Tech. In it, Elizabeth Tracey, director of electronic media for Johns Hopkins Medicine in Baltimore, and Rick Lange, MD, president of Texas Tech Health El Paso, look at the top medical...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-19T19:00:00+00:00",
+    "date_str": "Dec 19, 2026"
+  },
+  {
+    "title": "Patient Care Is Killing Us",
+    "url": "https://www.medpagetoday.com/opinion/second-opinions/124345",
+    "summary": "(MedPage Today) -- For 8 to 10 hours a day during my career as an interventional cardiologist, I worked in a cath lab. I was bombarded by radiation and wore 30 lbs. of lead to protect myself from it. At 45, I ruptured a disc and was sidelined...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-19T17:00:00+00:00",
+    "date_str": "Dec 19, 2026"
+  },
+  {
+    "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
+    "url": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package/",
+    "summary": "A bipartisan healthcare extenders package is stalled in the Senate amid a request from Sen. Rick Scott (R-Fla.) to attach his bill that would add new labeling requirements for prescription drugs. Senators who led the package’s bicameral negotiations are aiming to pass the measure through unanimous consent in the final days of this Congress, which...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-19T18:43:28+00:00",
+    "date_str": "Dec 19, 2026"
+  },
+  {
     "title": "Opinion: What do students gain from the first two years of medical school?",
     "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
     "summary": "“Medical schools need to make a more convincing argument that two years of rote memorization is worth $80,000 per year,” writes a reader.",
@@ -2368,35 +2398,5 @@
     "category_slug": "industry-news",
     "date": "2026-12-15T20:37:09+00:00",
     "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "Medicaid, a Key US Safety Net, Is Already Fraying Under Trump’s Work Rules",
-    "url": "https://kffhealthnews.org/medicaid/medicaid-work-requirements-federal-delay-states-uninsured-red-tape/",
-    "summary": "Millions of Americans have turned to Medicaid after life-altering medical diagnoses or job loss. President Donald Trump’s signature tax-and-domestic-policy law is poised to tear a hole in that safety net.",
-    "source": "KFF Health News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-14T10:00:00+00:00",
-    "date_str": "Dec 14, 2026"
-  },
-  {
-    "title": "First Responders Note More Calls About People With Dementia and Nowhere To Go",
-    "url": "https://kffhealthnews.org/aging/dementia-crisis-response-involuntary-commitment-alzheimers-montana/",
-    "summary": "When Susan Snow’s husband was diagnosed with Alzheimer’s, she expected to deal with his memory loss, but not the suicidal thoughts that followed — or the care gaps that come when dementia and psychiatric distress collide. States are struggling to provide mental healthcare for people with dementia in crisis.",
-    "source": "KFF Health News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-14T10:00:00+00:00",
-    "date_str": "Dec 14, 2026"
-  },
-  {
-    "title": "31 States Choose to Delay Enforcement of Medicaid Work Requirements",
-    "url": "https://medcitynews.com/2026/12/31-states-choose-to-delay-enforcement-of-medicaid-work-requirements/",
-    "summary": "KFF reports that 31 states are delaying enforcement of Medicaid work requirements for up to six months, while 12 will proceed with implementation. The post 31 States Choose to Delay Enforcement of Medicaid Work Requirements appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-14T23:00:06+00:00",
-    "date_str": "Dec 14, 2026"
   }
 ]
