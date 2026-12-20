@@ -1,5 +1,25 @@
 [
   {
+    "title": "California bans quartz countertop fabrication",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
+    "summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-19T22:27:18+00:00",
+    "date_str": "Dec 19, 2026"
+  },
+  {
+    "title": "AI toys and why child development experts are concerned about them",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+    "summary": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-19T22:27:14+00:00",
+    "date_str": "Dec 19, 2026"
+  },
+  {
     "title": "30 Years of Statin Data; Cooling Saline for Thrombectomy",
     "url": "https://www.medpagetoday.com/podcasts/healthwatch/124354",
     "summary": "(MedPage Today) -- TTHealthWatch is a weekly podcast from Texas Tech. In it, Elizabeth Tracey, director of electronic media for Johns Hopkins Medicine in Baltimore, and Rick Lange, MD, president of Texas Tech Health El Paso, look at the top medical...",
@@ -2378,25 +2398,5 @@
     "category_slug": "industry-news",
     "date": "2026-12-16T00:10:35+00:00",
     "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Former Iowa GOP governor candidate to lead RFK Jr.-aligned group",
-    "url": "https://thehill.com/policy/healthcare/6283271-zach-lahn-maha-action-leader/",
-    "summary": "Former Iowa gubernatorial candidate Zach Lahn was named as the new leader of an advocacy group supporting Health and Human Services Secretary Robert F. Kennedy Jr’s Make America Healthy Again (MAHA) agenda. MAHA Action on Monday said Lahn, who lost the race for Iowa governor last month to Democrat Rob Sand, would succeed Tony Lyons as...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-15T22:23:38+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
-    "url": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/",
-    "summary": "The Food and Drug Administration (FDA) on Tuesday announced it has approved a first-of-its-kind blood test that can detect dozens of different cancers, including those for which there are no recommended screening options. The agency granted approval to Galleri, a multi-cancer prescription test developed by the biotechnology company GRAIL. According to the company, the single...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-15T20:37:09+00:00",
-    "date_str": "Dec 15, 2026"
   }
 ]
