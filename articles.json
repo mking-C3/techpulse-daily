@@ -1,5 +1,55 @@
 [
   {
+    "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+    "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+    "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-20T19:56:40+00:00",
+    "date_str": "Dec 20, 2026"
+  },
+  {
+    "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
+    "url": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again",
+    "summary": "Instead of picking a new resolution this new year, challenge yourself to retry a hobby you quit. Sign up for Life Kit's Guide to Trying Again for tips on how to turn your goal into a lasting habit.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-20T17:02:00+00:00",
+    "date_str": "Dec 20, 2026"
+  },
+  {
+    "title": "Deciding Who Sacrifices Is the Hard Part of Fixing U.S. Healthcare",
+    "url": "https://www.medpagetoday.com/opinion/prescriptionsforabrokensystem/124346",
+    "summary": "(MedPage Today) -- In early December, a potential presidential candidate-to-be stood before students at Samford University and said, \"We [Republicans] should have addressed the healthcare crisis when we had a chance.\" Vice President JD Vance claims...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-20T17:00:00+00:00",
+    "date_str": "Dec 20, 2026"
+  },
+  {
+    "title": "Wisconsin health secretary says state's measles cases are undercounted, calls for more vaccinations",
+    "url": "https://thehill.com/policy/healthcare/6293368-wisconsin-measles-cases-undercounted/",
+    "summary": "Wisconsin Health Secretary Kirsten Johnson on Sunday said that the number of reported measles cases in her state have been undercounted, and she encouraged people to get themselves and their children vaccinated as cases surpass those seen in Pennsylvania. \"We are doing everything we can, working with our local health department at the state, just...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-20T20:48:10+00:00",
+    "date_str": "Dec 20, 2026"
+  },
+  {
+    "title": "Gottlieb says anger toward healthcare system is 'understandable' after Mangione sentencing",
+    "url": "https://thehill.com/policy/healthcare/6293360-scott-gottlieb-healthcare-luigi-mangione-sentencing/",
+    "summary": "Scott Gottlieb, the former commissioner of the Food and Drug Administration (FDA), on Sunday said the anger toward the state of the American healthcare system is \"understandable,\" days after Luigi Mangione was sentenced for the shooting death of UnitedHealthcare CEO Brian Thompson. \"Face the Nation\" host Margaret Brennan asked Gottlieb, who is on the UnitedHealthcare...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-20T20:29:12+00:00",
+    "date_str": "Dec 20, 2026"
+  },
+  {
     "title": "After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer",
     "url": "https://medcitynews.com/2026/12/beone-medicines-brukinsa-first-line-mcl-btk-inhibitor-ash-onc/",
     "summary": "BeOne Medicines’ Brukinsa significantly improved overall survival compared to a chemotherapy regimen in previously untreated mantle cell lymphoma, meeting the main goal of its confirmatory Phase 3 trial. If approved in this setting, the BTK inhibitor would become the first chemo-free option for first-line treatment of this blood cancer. The post After ASH Data Reveal, BeOne Looks to Change Standard of Care in Rare Blood Cancer appeared first on MedCity News .",
@@ -2347,56 +2397,6 @@
     "category": "Senior Health",
     "category_slug": "senior-health",
     "date": "2026-12-15T21:15:24+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "Napping and Brain Health; Alzheimer's Blood Tests Rising; JAMA Expression of Concern",
-    "url": "https://www.medpagetoday.com/neurology/generalneurology/124298",
-    "summary": "(MedPage Today) -- Late-life sleep and napping trajectories were associated with postmortem neuropathology in a study of older Japanese American men, with favorable associations emerging for daytime napping. (SLEEP) Older adults with APOE4 genotypes...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T20:37:37+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "FDA Approves First Blood Test for Over 50 Cancers",
-    "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124297",
-    "summary": "(MedPage Today) -- The FDA approved Galleri, a blood test that screens for multiple types of cancer, including those with no guideline-recommended screening options, in adults ages 50 and older, the agency said Tuesday. The prescription test...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T19:37:21+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "Healthy Ultraprocessed Veggies? Athletes' Elevated Troponin; Cardiologist Sex Gap",
-    "url": "https://www.medpagetoday.com/cardiology/generalcardiology/124296",
-    "summary": "(MedPage Today) -- Does eating ultraprocessed foods negate a healthy plant-based diet? A large cohort study suggests not. (European Heart Journal) Thirty years on, researchers could still find a legacy cardiovascular benefit from 5 years of primary...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T18:48:34+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "In a Surprise Move, FDA Approves Ianalumab for Sjogren's Disease",
-    "url": "https://www.medpagetoday.com/rheumatology/generalrheumatology/124295",
-    "summary": "(MedPage Today) -- The FDA approved the first-in-class biologic drug ianalumab (Khondaya) for treating severe Sjögren's disease in adults, manufacturer Novartis announced. \"This approval marks a turning point for patients living with severe...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T18:35:30+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "Health Gorilla dropped from Epic’s lawsuit alleging EHR misuse",
-    "url": "https://www.healthcaredive.com/news/health-gorilla-dropped-epic-lawsuit-aehr-misuse/885969/",
-    "summary": "The data exchange facilitator exits Epic's EHR data lawsuit, but the fight isn't over as claims still stand against other health tech companies that allegedly monetized medical records.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T20:45:40+00:00",
     "date_str": "Dec 15, 2026"
   }
 ]
