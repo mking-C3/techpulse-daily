@@ -1,5 +1,35 @@
 [
   {
+    "title": "Bean Secures $15M to Scale Childhood Obesity Care",
+    "url": "https://medcitynews.com/2026/12/bean-secures-15m-to-scale-childhood-obesity-care/",
+    "summary": "Bean’s seed round was led by Headline, with participation from SpringTide Ventures and Mother Ventures. The post Bean Secures $15M to Scale Childhood Obesity Care appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-20T22:36:31+00:00",
+    "date_str": "Dec 20, 2026"
+  },
+  {
+    "title": "'That's Ridiculous': What We Heard This Week",
+    "url": "https://www.medpagetoday.com/opinion/what-we-heard/124357",
+    "summary": "(MedPage Today) -- \"The plans only have to give one notification that people are going to be automatically enrolled in Medicare Advantage, and that's ridiculous.\" -- Lawrence Casalino, MD, PhD, MPH, former member of the Medicare Payment Advisory...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-20T21:00:00+00:00",
+    "date_str": "Dec 20, 2026"
+  },
+  {
+    "title": "Senate confirms Trump's pick as surgeon general after nearly two-year vacancy",
+    "url": "https://thehill.com/homenews/senate/6293707-senate-confirms-nicole-saphier-surgeon-general/",
+    "summary": "The Senate confirmed President Trump’s pick for surgeon general, Nicole Saphier, on Sunday in a 50-47 vote, ending a nearly two-year vacancy after the upper chamber rejected previous nominees. Saphier, director of breast imaging at Memorial Sloan Kettering Cancer Center-Monmouth and a former Fox News contributor, is a strong advocate for Health and Human Services...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-20T21:35:59+00:00",
+    "date_str": "Dec 20, 2026"
+  },
+  {
     "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
     "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
     "summary": "The U.S. Senate passed a large package of health care policies and confirmed several of President Trump’s health nominees early Sunday morning",
@@ -2367,36 +2397,6 @@
     "category": "Senior Health",
     "category_slug": "senior-health",
     "date": "2026-12-15T22:29:21+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "House Overwhelmingly Passes 'Health Extenders' Bill",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/medicare/124302",
-    "summary": "(MedPage Today) -- Healthcare groups were generally positive about a \"health extenders\" bill passed Monday by the House, which includes $1.3 billion to extend a Medicare Physician Fee Schedule pay boost. \"The Health Care Extenders and Improvement...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T22:09:19+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "CAR T-Cell Therapy Shows Promise in Rare, Aggressive AML Subtype",
-    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124301",
-    "summary": "(MedPage Today) -- NEW ORLEANS -- Chimeric antigen receptor (CAR) T-cell therapy targeting folate receptor alpha (FOLR1) showed promising efficacy and safety in a small phase I trial of pediatric patients with relapsed or refractory FOLR1-positive...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T21:32:14+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "Fixed-Duration Bispecific Regimen Ups PFS in R/R Follicular Lymphoma Versus Standard",
-    "url": "https://www.medpagetoday.com/meetingcoverage/ashhematology/124300",
-    "summary": "(MedPage Today) -- NEW ORLEANS -- Progression-free survival (PFS) in relapsed/refractory follicular lymphoma improved significantly in patients treated with a two-drug bispecific antibody-based regimen versus a current two-drug standard, a large...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T21:15:24+00:00",
     "date_str": "Dec 15, 2026"
   }
 ]
