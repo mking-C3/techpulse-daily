@@ -1,5 +1,225 @@
 [
   {
+    "title": "Listen: California Sues Trump Administration Over Billions of Withheld Medicaid Dollars",
+    "url": "https://kffhealthnews.org/medicaid/listen-california-sues-trump-administration-over-billions-of-withheld-medicaid-dollars/",
+    "summary": "KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF—an independent source of health policy research, polling, and journalism. Learn more about KFF. This article first appeared on KFF Health News and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 […]",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-22T10:00:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Watch: A Bowel Disease Often Kills Babies. This Toddler Survived.",
+    "url": "https://kffhealthnews.org/health-care-costs/watch-a-bowel-disease-often-kills-babies-this-toddler-survived/",
+    "summary": "KFF Health News is a national newsroom that produces in-depth journalism about health issues and is one of the core operating programs at KFF—an independent source of health policy research, polling, and journalism. Learn more about KFF. This article first appeared on KFF Health News and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 […]",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-22T10:00:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Americans With Job-Based Health Insurance Aren’t Insulated From Rising Medical Costs",
+    "url": "https://kffhealthnews.org/insurance/employed-sponsored-job-based-health-insurance-costs-affordability-priced-out/",
+    "summary": "More than half of Americans under 65 get health coverage through their jobs. High healthcare costs are forcing employees and employers to make hard decisions about health benefits as congressional healthcare debates loom.",
+    "source": "KFF Health News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-22T10:00:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "6 Questions Biotech Leadership Teams Should Address",
+    "url": "https://medcitynews.com/2026/12/6-questions-biotech-leadership-teams-should-address/",
+    "summary": "[Sponsored] A white paper from VCLS offers an executive framework for how biotechnology companies can reap the benefits of a clearly articulated strategy for how their science leads to a product that regulators approve, health systems will pay for, helps physicians and will benefit their patients. The post 6 Questions Biotech Leadership Teams Should Address appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-22T12:50:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+    "url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/?utm_campaign=rss",
+    "summary": "A CAR-T therapy for multiple myeloma from Gilead Sciences won FDA approval, setting up a showdown with another cell therapy.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T12:20:56+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "STAT+: Key Senate Democrat asks for input on how to spend billions to rebuild U.S. public health system",
+    "url": "https://www.statnews.com/2026/12/22/patty-murray-public-comment-public-health-infrastructure-saves-lives-act/?utm_campaign=rss",
+    "summary": "Sen. Patty Murray is crafting a plan to spend billions on science and public health.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T11:00:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "The new drug talk parents — and physicians — are having with teens",
+    "url": "https://www.statnews.com/2026/12/22/peptides-now-included-parent-teen-drug-talk/?utm_campaign=rss",
+    "summary": "A growing number of parents and doctors are navigating new territory: the increased interest in unregulated peptides among young adults and teenagers.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T09:30:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "STAT+: Dems probe conflicts of interest on influential preventive services panel",
+    "url": "https://www.statnews.com/2026/12/22/democrats-press-rfk-jr-uspstf-conflict-waivers/?utm_campaign=rss",
+    "summary": "Democrats demand answers from RFK Jr. over blanket conflict-of-interest waivers for preventive care panel members.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T09:30:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "STAT+: At a Trump club, power players jostled for RFK Jr.’s attention — and influence on health care",
+    "url": "https://www.statnews.com/2026/12/22/meha-summit-lobbying-rfk-jr-make-everyone-healthy-again/?utm_campaign=rss",
+    "summary": "Robert F. Kennedy Jr., Billy Evans, and Caitlyn Jenner: It was a curious group, onlookers agreed, that strolled into the Trump International Golf Club last week.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T09:30:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Opinion: Influencers promote testosterone for women. The science says something very different",
+    "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+    "summary": "“An echo chamber is not a substitute for clinical evidence,” write Judy Butler and Adriane Fugh-Berman.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T09:30:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Opinion: Smokers barely get lung cancer screening — and it’s not their fault",
+    "url": "https://www.statnews.com/2026/12/22/lung-cancer-screening-smokers-policy-research-efficacy-incentives/?utm_campaign=rss",
+    "summary": "Increased lung cancer screening could drive among the largest reductions in cancer mortality in the next decade, expert writes.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T09:30:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "STAT+: The 3 major health care fights to watch in 2027",
+    "url": "https://www.statnews.com/2026/12/22/democrats-2027-health-care-agenda-3-fights-to-watch/?utm_campaign=rss",
+    "summary": "STAT reveals how Democrats will approach the biggest health policy fights of 2027.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T09:30:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "STAT+: Federal investigators ramp up scrutiny of Epic’s alleged information blocking practices",
+    "url": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/?utm_campaign=rss",
+    "summary": "Federal agencies appear to be intensifying their scrutiny of the business practices of electronic health records giant Epic Systems, according to multiple sources.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T09:30:00+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
+    "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T12:20:54+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Hospital Fires Doctor After Pregnant Patients Were Given Drugs Without Consent",
+    "url": "https://www.medpagetoday.com/publichealthpolicy/ethics/124370",
+    "summary": "(MedPage Today) -- A New York City hospital serving a low-income community has fired a doctor after inspectors found that dozens of pregnant patients were prescribed medications without being told of the potential risks to themselves or their babies...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-21T16:30:26+00:00",
+    "date_str": "Dec 21, 2026"
+  },
+  {
+    "title": "AI Chatbot Detects Man's Mini-Stroke",
+    "url": "https://www.medpagetoday.com/casestudies/emergencymedicine/124364",
+    "summary": "(MedPage Today) -- A hospital in Israel said it treated the first recorded case of a patient identified by an AI chatbot as having stroke symptoms during an unrelated chat. A 60-year-old man was using ChatGPT to help with a technical computer...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-21T14:20:11+00:00",
+    "date_str": "Dec 21, 2026"
+  },
+  {
+    "title": "Dogs Killed Doctor; 'Christmas Coronary' Warning; FDA Allows Cancer-Bleach Trial",
+    "url": "https://www.medpagetoday.com/primarycare/generalprimarycare/124363",
+    "summary": "(MedPage Today) -- Note that some links may require registration or subscription. An attack by dogs during a jog led to the October death of Heather Kovich, MD, a prominent family medicine physician in New Mexico who worked at the Northern Navajo...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-21T14:07:41+00:00",
+    "date_str": "Dec 21, 2026"
+  },
+  {
+    "title": "2027 Outlook: Women’s health could see increased investment, research amid new federal attention",
+    "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
+    "summary": "Women's health leaders anticipate increased investment, consolidation and greater adoption of AI and digital health tools in 2027, particularly in areas such as menopause care, diagnostics and preventive services.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-22T13:31:30.430826+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "2027 Outlook: Value-based care enters its 'prove-it' year as budgets tighten",
+    "url": "https://www.fiercehealthcare.com/payers/2027-outlook-value-based-care-enters-its-prove-it-year-budgets-tighten",
+    "summary": "Operationalizing value-based care remains painstakingly hard. Here are the top predictions for the next era of VBC, based on interviews with 18 experts across markets.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-22T13:31:30.430876+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "2027 Outlook: Medicare Advantage's star ratings set for more volatility",
+    "url": "https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility",
+    "summary": "Significant shifts in methodology and yo-yoing scores have pushed insurers to embrace legal avenues to seek change. And that is likely to be the status quo, with more policy changes on the way.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-22T13:31:30.430904+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Cooking linked to decreased dementia risk: Study",
+    "url": "https://thehill.com/policy/healthcare/6296219-cooking-more-decreased-dementia-risk-study/",
+    "summary": "Researchers examined data from nearly 11,000 people aged 65 and over in Japan across six years.",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-22T11:51:28+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Trump administration moves to sell Red Cross headquarters to president's library foundation: Report",
+    "url": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/",
+    "summary": "The Trump administration consented to a $25 million purchase of a Washington, D.C., city block — that includes the American Red Cross headquarters — by President Trump's library foundation, according to a new report. The Washington Post reported on Monday that the purchase agreement follows behind-the-scenes General Services Administration (GSA) and library foundation discussions, with...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-22T02:48:35+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
     "title": "Insurance Executives Seek To Block Records Request That Would Reveal Names, Salaries",
     "url": "https://kffhealthnews.org/insurance/insurance-executives-lawsuit-records-request-shield-names-salaries-south-carolina-blue-cross-blue-shield/",
     "summary": "Three South Carolina health insurance leaders are suing to stop a state agency from releasing records containing their names and salaries. The public records dispute comes as insurance companies across the country face scrutiny over high premiums and frequent denials.",
@@ -2178,225 +2398,5 @@
     "category_slug": "drug-coverage",
     "date": "2026-12-16T23:46:09.739417+00:00",
     "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Zeldin pledges to work on pesticide reviews 'expeditiously' as EPA could get more time in the farm bill",
-    "url": "https://thehill.com/policy/energy-environment/6286311-epa-zeldin-pesticide-reviews-farm-bill/",
-    "summary": "Environmental Protection Agency (EPA) Administrator Lee Zeldin told reporters Wednesday that he would work to get pesticide reviews done “expeditiously” even as Congress considers giving the agency five extra years to complete them. Zeldin told reporters the agency would complete the reviews “as expeditiously and efficiently as possible.” “I haven’t even kept up with, you...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-16T22:50:22+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Trump administration extends ObamaCare open enrollment deadline",
-    "url": "https://thehill.com/policy/healthcare/6285646-trump-extends-obamacare-deadline/",
-    "summary": "The Trump administration is giving people an extra week to sign up for ObamaCare plans through the federal HealthCare.gov website, amid complaints from lawmakers, brokers and insurers that new identity verification requirements were causing problems. The deadline for coverage that begins Jan. 1 is now Dec. 22, according to the Centers for Medicare and...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-16T19:49:22+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Abortion provider group breaks with allies over Democratic legislation",
-    "url": "https://thehill.com/policy/healthcare/6285319-abortion-rights-groups-split-democrats/",
-    "summary": "The National Abortion Federation (NAF) is breaking with other major reproductive rights groups and opposing Democratic legislation to guarantee access to abortion, arguing it doesn't go far enough. The announcement from the NAF, which represents abortion providers, shows cracks in the abortion rights movement that could complicate efforts to take advantage of new Democratic majorities...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-16T18:44:59+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Mental health ratings mired below pre-COVID levels: Survey",
-    "url": "https://thehill.com/policy/healthcare/6284909-gallup-poll-us-mental-health/",
-    "summary": "A new poll shows Americans' self-assessments of their mental health are mired at levels worse than before the 2020 COVID-19 pandemic. The Gallup poll released Wednesday and conducted in partnership with the West Health-Gallup Center on Healthcare in America found that 31 percent of respondents described their mental health or emotional well-being as \"excellent.\" The...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-16T17:25:18+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "How Indiana Businesses Got Republicans and Democrats To Tackle Hospital Prices",
-    "url": "https://kffhealthnews.org/health-care-costs/indiana-hospital-price-cap-tax-exempt-nonprofit-law-republicans-democrats/",
-    "summary": "Pushed by business leaders struggling with healthcare costs, Indiana legislators passed a law that threatens the tax-exempt status of major hospital systems that don’t meet price limits set by the state.",
-    "source": "KFF Health News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-16T10:00:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "New Maternity Billing System Rollout Is No Bundle of Joy",
-    "url": "https://kffhealthnews.org/health-industry/maternity-pregnancy-care-billing-coding-change-january-2027/",
-    "summary": "For patients who are expecting, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-    "source": "KFF Health News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-16T10:00:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Biotech Showcase 2027",
-    "url": "https://medcitynews.com/2026/12/biotech-showcase-2027/",
-    "summary": "[Sponsored] Biotech Showcase 2027 connects biotech innovators, investors, and industry leaders to drive partnerships, investment, and innovation. The post Biotech Showcase 2027 appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-16T16:30:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "A Telehealth Rule Gives Clinics Permission — It Does Not Give Them A Program",
-    "url": "https://medcitynews.com/2026/12/a-telehealth-rule-gives-clinics-permission-does-not-give-them-a-program/",
-    "summary": "Qualified practitioners get a permanent path to prescribe controlled medications by telemedicine without a prior in-person evaluation. For healthcare facilities, big and small, that is a real opportunity.Many clinics will assume these three things come with it. The post A Telehealth Rule Gives Clinics Permission — It Does Not Give Them A Program appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-16T14:37:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "STAT+: Medicare’s obesity drug pilot is taking off, but unequally",
-    "url": "https://www.statnews.com/2026/12/16/biotech-news-medicare-obesity-drug-program-takes-off-but-unequally/?utm_campaign=rss",
-    "summary": "From July until the end of November, 1.1 million seniors filled 3.6 million prescriptions for GLP-1 weight loss drugs, according to the new data.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T14:40:48+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee system, and more",
-    "url": "https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss",
-    "summary": "Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee system that helps fund the FDA",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T14:35:56+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
-    "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production/?utm_campaign=rss",
-    "summary": "Three Democratic lawmakers reintroduced two bills that would bolster U.S. domestic pharmaceuticals manufacturing and, they say, lower drug prices.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T14:00:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Senate hearing puts pressure on whole-leaf kratom",
-    "url": "https://www.statnews.com/2026/12/16/health-news-senate-hearing-puts-pressure-on-whole-leaf-kratom/?utm_campaign=rss",
-    "summary": "Some Congress members continue to push restrictions on all kratom products, beyond the recent bans to 7-OH and MGPI.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T12:52:53+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
-    "url": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
-    "summary": "GSK has signed a data license deal with Onyx Bio that gives it access to data on the immune responses of healthy people and autoimmune patients",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T12:00:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
-    "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-    "summary": "“Getting the MMR vaccine is far safer than getting measles,” writes Debra Bogen, Pennsylvania’s secretary of health.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T09:30:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Opinion: What my OCD taught me about doctoring in the age of AI",
-    "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-    "summary": "“Doctors have to use AI as a tool, not a replacement for our hard-earned clinical skills.”",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T09:30:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "STAT+: Researchers lay bare AI’s limitations in biology at an international machine learning conference",
-    "url": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/?utm_campaign=rss",
-    "summary": "Researchers at a machine-learning conference showed how AI models struggle with understanding biology and biological data.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T09:30:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "STAT+: How Epic is helping draft legislation in its home state to oversee health AI pilots",
-    "url": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
-    "summary": "In recent weeks, Epic’s ability to shape public policies that overlap with its business interests was on vivid display in Wisconsin.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T09:30:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "STAT+: Best Biopharma CEO of 2026? It’s no contest",
-    "url": "https://www.statnews.com/2026/12/16/best-biopharma-ceo-of-2026-its-no-contest/?utm_campaign=rss",
-    "summary": "A new pancreatic cancer drug was biotech's biggest story this year. It's also why the CEO of the company that developed it was Adam Feuerstein's 2026 Best Biopharma CEO.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T09:30:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-    "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-    "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-16T16:32:04+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "AHA Reverses Research Retraction; Anthrax Hippo Meat Kills 5; ACA Deadline Extended",
-    "url": "https://www.medpagetoday.com/cardiology/generalcardiology/124309",
-    "summary": "(MedPage Today) -- Note that some links may require registration or subscription. After years of legal battles, the American Heart Association said it will reverse its retraction of research by a cardiologist that criticized affirmative action...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-16T14:35:40+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "No Question Now: CAR-T Therapy in Autoimmune Disease Carries Risk of Death",
-    "url": "https://www.medpagetoday.com/rheumatology/generalrheumatology/124294",
-    "summary": "(MedPage Today) -- A patient receiving chimeric antigen receptor (CAR) T-cell therapy in a manufacturer-sponsored trial has died, the company announced late Monday, and its program is now on hold. Cabaletta Bio, based in Philadelphia, said the...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T18:22:58+00:00",
-    "date_str": "Dec 15, 2026"
-  },
-  {
-    "title": "I Lost My Job to an AI Scribe",
-    "url": "https://www.medpagetoday.com/opinion/second-opinions/124293",
-    "summary": "(MedPage Today) -- \"They're replacing you with a computer program to save money,\" said the lady from Human Resources. A few months before starting medical school, I was suddenly fired -- along with every scribe in our hospital department. I could...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-15T17:32:35+00:00",
-    "date_str": "Dec 15, 2026"
   }
 ]
