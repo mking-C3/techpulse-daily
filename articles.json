@@ -1,5 +1,105 @@
 [
   {
+    "title": "What if Healthcare Didn’t Have to Wait for Frontier Models to Improve?",
+    "url": "https://medcitynews.com/2026/12/what-if-healthcare-didnt-have-to-wait-for-frontier-models-to-improve/",
+    "summary": "A British company with offices in South San Francisco believes it has developed an AI platform that can improve accuracy and usability of LLMs as well as be cost-efficient for the healthcare industry to use. The post What if Healthcare Didn’t Have to Wait for Frontier Models to Improve? appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-23T02:10:26+00:00",
+    "date_str": "Dec 23, 2026"
+  },
+  {
+    "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
+    "url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+    "summary": "Arul Health’s pre-seed round was led by Redesign Health, with support from Techstars, Northwestern Medicine, the American Cancer Society and several angel investors. The post Startup Raises $2M To Help Patients Navigate Healthcare with AI appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-22T23:19:22+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work",
+    "url": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
+    "summary": "Patients expect faster answers and more convenience than ever before, and smaller practices often struggle to keep up. This month, EverHealth announced the launch of FrontOffice+, an EHR integrated AI tool to help small practices juggle phone calls, messages, and more. The post How AI Could Help Independent Medical Practices Streamline Front and Back Office Work appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-22T22:45:19+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+    "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-22T23:17:45+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Oral Drug Passes Mid-Stage Test in Cutaneous Lupus",
+    "url": "https://www.medpagetoday.com/rheumatology/lupus/124390",
+    "summary": "(MedPage Today) -- Patients with cutaneous lupus erythematosus (CLE) in a placebo-controlled phase II trial showed substantially more improvement when taking deucravacitinib (Sotyktu) for 16 weeks compared with placebo, researchers said. Scores...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-22T17:14:43+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Male Infertility Tied to Multiple Health Conditions",
+    "url": "https://www.medpagetoday.com/urology/urology/124389",
+    "summary": "(MedPage Today) -- Infertility had significant associations with multiple negative health outcomes in men, particularly genitourinary cancers, as well as cardiometabolic disorders and an increased mortality risk, a large review and meta-analysis...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-22T16:54:37+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Tools for Diagnosing Systemic Mastocytosis 'Are Still Falling Behind'",
+    "url": "https://www.medpagetoday.com/meetingcoverage/acaaivideopearls/124388",
+    "summary": "(MedPage Today) -- Despite advances in the treatment of indolent systemic mastocytosis (SM), delayed diagnosis remains a challenge, underscoring the need for better diagnostic tools and objective measures of disease burden. In this exclusive MedPage...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-22T16:14:17+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Death of Beloved Doctor on the Navajo Nation Spurs Fresh Concerns About Stray Dogs",
+    "url": "https://www.medpagetoday.com/primarycare/generalprimarycare/124387",
+    "summary": "(MedPage Today) -- Heather Kovich, MD, always called to check up on Otis Detsoi. He and her other patients were like family members. They'd talk about the kids, their livestock and gardens, and -- of course -- about their health. It was Kovich...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-22T15:11:25+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike",
+    "url": "https://www.medpagetoday.com/practicemanagement/medicolegal/124386",
+    "summary": "(MedPage Today) -- Note that some links may require registration or subscription. How did a doctor banned from practicing medicine in Canada get licensed in Florida? (The Guardian) RSV cases are starting to increase throughout the U.S., later...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-22T14:34:52+00:00",
+    "date_str": "Dec 22, 2026"
+  },
+  {
+    "title": "Inside Elevance Health's push for greater data connectivity",
+    "url": "https://www.fiercehealthcare.com/payers/inside-elevance-healths-push-greater-data-connectivity",
+    "summary": "Elevance Health is putting a focus on interoperability in its efforts to make healthcare simpler, and recently earned a nod from Epic for that work.",
+    "source": "Fierce Healthcare",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-23T04:53:51.915878+00:00",
+    "date_str": "Dec 23, 2026"
+  },
+  {
     "title": "Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition",
     "url": "https://medcitynews.com/2026/12/gilead-sciences-multiple-myeloma-car-t-cell-therapy-fda-approval-anito-cel-zenddmya-bcma-gild/",
     "summary": "Gilead Sciences’ Zenddmya received accelerated FDA approval as a fourth-line multiple myeloma treatment. Zenddmya comes from a platform technology intended to improve safety and efficacy of cell therapies, giving the new Gilead drug potential advantages that could position it to take market share from Carvykti, a cell therapy in the same class from partners Legend Biotech and Johnson & Johnson. The post Gilead Gets FDA Nod for Multiple Myeloma Cell Therapy From $7.8B Arcellx Acquisition appeared first on MedCity News .",
@@ -2298,105 +2398,5 @@
     "category_slug": "healthcare-policy",
     "date": "2026-12-17T09:30:00+00:00",
     "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "How health insurers built a system that ensures they come out ahead",
-    "url": "https://www.statnews.com/2026/12/17/how-health-insurers-squeeze-employers/?utm_campaign=rss",
-    "summary": "A STAT examination reveals how the nation’s largest health insurers have constructed a system that entangles employers in restrictive contracts.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T09:30:00+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "STAT+: In cardiology, AI aims to cut unnecessary invasive procedures. Can it also cut costs?",
-    "url": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
-    "summary": "An AI tool for coronary artery disease promised to reduce invasive procedures and cut health care costs. What does real-world data reveal?",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T09:30:00+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "STAT+: The Worst Biopharma CEO of 2026 lost her job, and for good reason",
-    "url": "https://www.statnews.com/2026/12/17/the-worst-biopharma-ceo-of-2026-plus-runners-up/?utm_campaign=rss",
-    "summary": "The Worst Biopharma CEO of 2026? There's a clear winner, STAT's Adam Feuerstein writes, and some clear runners-up, too.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T09:30:00+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "STAT+: U.K. proceeds with registry for drug and device makers to report payments made to doctors",
-    "url": "https://www.statnews.com/pharmalot/2026/12/17/uk-proceeds-with-registry-for-drug-and-device-makers-report-payments-doctors/?utm_campaign=rss",
-    "summary": "The U.K. government published long-awaited voluntary guidelines that drug and device makers should follow for disclosing payments to doctors and others.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T09:00:00+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "How to stop trying to fix yourself and unlock contentment",
-    "url": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
-    "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T12:00:00+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "'Walking soccer' keeps athletes on the field into old age",
-    "url": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
-    "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T10:06:00+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "U.S. life expectancy hits another all-time high",
-    "url": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
-    "summary": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T09:24:27+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "Study Questions Benefits of Tamiflu in Critically Ill Flu Patients",
-    "url": "https://www.medpagetoday.com/criticalcare/generalcriticalcare/124319",
-    "summary": "(MedPage Today) -- The antiviral oseltamivir (Tamiflu) was ineffective in critically ill patients with influenza, and may even cause harm, data from the REMAP-CAP randomized adaptive platform trial suggested. Participants were assigned to receive...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-16T23:30:00+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Simple Reminders Insufficient for Getting Older Women Up and Moving Enough",
-    "url": "https://www.medpagetoday.com/cardiology/generalcardiology/124313",
-    "summary": "(MedPage Today) -- Low-effort messaging was not the way to get older women moving and improving their cardiovascular health, a large randomized trial found. Testing a low-intensity intervention designed to motivate women ages 66 and older to increase...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-16T17:30:52+00:00",
-    "date_str": "Dec 16, 2026"
-  },
-  {
-    "title": "Tennessee Prepares to Test Drugs Used on Christa Pike but Wants Supplier Kept Secret",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/ethics/124312",
-    "summary": "(MedPage Today) -- Tennessee officials are prepared to test the lethal drugs used in Christa Pike's failed execution, but they worry that turning over the vials will disclose the state's pentobarbital supplier, an attorney for the state argued...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-16T17:20:23+00:00",
-    "date_str": "Dec 16, 2026"
   }
 ]
