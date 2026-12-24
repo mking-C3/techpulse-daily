@@ -1,5 +1,25 @@
 [
   {
+    "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
+    "url": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/",
+    "summary": "A Kaiser Permanente nurse who works in the health system’s San Francisco location described AI tools that she believes is jeopardizing patient safety and diminishing the judgment of nurses. Another suggested patient privacy is being threatened as AI listens to patient calls and then is used on one-on-one reviews of nurse interaction with patients. The post Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety appeared first on MedCity News .",
+    "source": "MedCity News",
+    "category": "Medicare News",
+    "category_slug": "medicare-news",
+    "date": "2026-12-24T02:18:22+00:00",
+    "date_str": "Dec 24, 2026"
+  },
+  {
+    "title": "Democrats ask CMS: Who's signed up for ACA coverage?",
+    "url": "https://thehill.com/newsletters/healthcare/6300634-lawmakers-demand-aca-coverage-data/",
+    "summary": "{beacon} Healthcare Healthcare The Big Story Democrats ask CMS: Who's signed up for ACA coverage? A group of Democratic senators are calling on the Trump administration to release ObamaCare open enrollment data, citing concerns with cuts to the law last year under the GOP's \"One Big Beautiful Bill Act.\" © Joe Raedle, Getty Images...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-23T22:55:33+00:00",
+    "date_str": "Dec 23, 2026"
+  },
+  {
     "title": "Taking Stock of the Trump Administration’s Impact on America’s Health",
     "url": "https://kffhealthnews.org/public-health/trump-health-policies-effects-rfk-transgender-hiv-dei-vaccines-abortion-immigrants-food/",
     "summary": "Rising rates of HIV, delayed cancer treatment, and a further resurgence of vaccine-preventable diseases could be on the horizon, a KFF Health News analysis shows.",
@@ -2377,26 +2397,6 @@
     "category": "Medicare News",
     "category_slug": "medicare-news",
     "date": "2026-12-17T22:47:36+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
-    "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
-    "summary": "A next-generation weight loss treatment from Novo Nordisk received FDA approval, making it the first approved obesity drug to target the amylin hormone.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T22:22:42+00:00",
-    "date_str": "Dec 17, 2026"
-  },
-  {
-    "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
-    "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss",
-    "summary": "The Trump administration is tightening eligibility for a federal drug discount program after finding some clinics serving people with STD and tuberculosis “misused” it.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-17T21:53:42+00:00",
     "date_str": "Dec 17, 2026"
   }
 ]
