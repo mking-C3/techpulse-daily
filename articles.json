@@ -1,5 +1,25 @@
 [
   {
+    "title": "Democrats zero in on Andy Kim’s bill to expand kid coverage",
+    "url": "https://www.politico.com/news/2026/12/25/democrats-want-each-kid-to-have-insurance-heres-how-it-could-happen-01226649",
+    "summary": "Key Congressional leaders support his legislation to automatically enroll every child in Medicaid.",
+    "source": "Health Care",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2026-12-25T19:00:00+00:00",
+    "date_str": "Dec 25, 2026"
+  },
+  {
+    "title": "GLP-1s could lower risk of obstructive sleep apnea: Study",
+    "url": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/",
+    "summary": "In obstructive sleep apnea, the throat muscles relax and block the airway",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-25T16:40:00+00:00",
+    "date_str": "Dec 25, 2026"
+  },
+  {
     "title": "Cases of flu, COVID and RSV are rising. What you need to know",
     "url": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
     "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
@@ -2377,26 +2397,6 @@
     "category": "Senior Health",
     "category_slug": "senior-health",
     "date": "2026-12-18T14:41:06+00:00",
-    "date_str": "Dec 18, 2026"
-  },
-  {
-    "title": "Healthcare costs are expected to become more volatile in 2027",
-    "url": "https://www.healthcaredive.com/news/healthcare-costs-are-expected-to-become-more-volatile-in-2027/886165/",
-    "summary": "Employers may need to reassess how they manage their benefits in order to provide plans that meet employees’ needs while offering some measure of affordability.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-18T18:00:00+00:00",
-    "date_str": "Dec 18, 2026"
-  },
-  {
-    "title": "HHS reins in 340B discounts for STD, tuberculosis clinics",
-    "url": "https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323/",
-    "summary": "New program eligibility requirements will end a decade-long policy that allowed STD and TB clinics to get 340B discounts if they received free supplies, closing a major loophole, per the HHS.",
-    "source": "Healthcare Dive - Latest News",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-18T17:00:32+00:00",
     "date_str": "Dec 18, 2026"
   }
 ]
