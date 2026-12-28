@@ -1,5 +1,115 @@
 [
   {
+    "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+    "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+    "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-28T09:30:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "Opinion: HIV prevention is being held back by American health policy",
+    "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+    "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-28T09:30:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+    "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+    "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-28T09:30:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "STAT+: 3 major trends to watch in telehealth",
+    "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+    "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-28T09:30:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "We wish we’d written that: STAT staffers share their favorite stories of 2026",
+    "url": "https://www.statnews.com/2026/12/28/stat-staff-jealousy-list-2026/?utm_campaign=rss",
+    "summary": "STAT staffers are sharing their favorite stories of 2026 — that they wish they had written.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-28T09:30:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+    "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-28T10:00:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+    "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+    "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-28T10:00:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+    "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-28T10:00:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "7,066 Dead in Outbreak; Doctor Shot and Beaten With Hammer; Relish Recall",
+    "url": "https://www.medpagetoday.com/infectiousdisease/ebola/124424",
+    "summary": "(MedPage Today) -- Note that some links may require registration or subscription. Congo's Health Ministry said on Sunday that cases in the country's Ebola outbreak have surpassed 14,000, with 7,066 deaths. (AP) Meanwhile, Kenya's government declared...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-28T14:36:48+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "Kate Middleton's Remission: 2-Year Mark Is Promising Sign, Oncologists Say",
+    "url": "https://www.medpagetoday.com/hematologyoncology/othercancers/124421",
+    "summary": "(MedPage Today) -- In January 2025, MedPage Today reported on Kate Middleton's announcement that she was in remission from cancer, and this January will mark 2 years cancer-free. In this report, oncologists weigh in on what that means for the Princess...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-28T14:00:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "A new class of Democratic doctors is coming for RFK Jr.",
+    "url": "https://thehill.com/policy/healthcare/6281928-incoming-democratic-doctors-congress/",
+    "summary": "An incoming class of Democratic lawmakers with medical degrees is poised to bring a new sense of urgency to the party’s healthcare priorities in the next Congress, including Medicare expansions and investigations into Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. After Jan. 3, the Senate will have four lawmakers with medical degrees,...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-28T11:00:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
     "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
     "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
@@ -2288,115 +2398,5 @@
     "category_slug": "drug-coverage",
     "date": "2026-12-19T03:58:07.379544+00:00",
     "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "Americans' support for a government-run health system grows: Gallup poll",
-    "url": "https://www.fiercehealthcare.com/regulatory/americans-support-government-run-health-system-grows-gallup-poll",
-    "summary": "A new poll finds that the majority of Americans support a shift toward a government-run healthcare system.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-19T03:58:07.379568+00:00",
-    "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "Industry Voices—How health system leaders need to respond to the 'Big Squeeze'",
-    "url": "https://www.fiercehealthcare.com/providers/industry-voices-how-health-system-leaders-need-respond-big-squeeze",
-    "summary": "With financial impacts of 2025's H.R. 1 ramping up next year, health systems need to quickly become leaner and more effective, healthcare financial consultants write.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-19T03:58:07.379594+00:00",
-    "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "HHS says it saved Medicare $42B in FY2025 through program integrity efforts",
-    "url": "https://www.fiercehealthcare.com/regulatory/hhs-says-it-saved-medicare-42b-fy2025-through-program-integrity-efforts",
-    "summary": "The Trump administration has released new data looking at savings from its efforts to address fraud, waste and abuse.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-19T03:58:07.379614+00:00",
-    "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "California AG sues Trump admin over nearly $2.3B in frozen Medicaid funding",
-    "url": "https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding",
-    "summary": "The lawsuit alleges CMS exceeded its legal authority by creating an “unwritten policy” to withhold funding, did not provide notice or comment opportunity and more.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-19T03:58:07.379641+00:00",
-    "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "CagriSema becomes Glemway as Novo FDA nod brings amylin combo approach to obesity",
-    "url": "https://www.fiercehealthcare.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity",
-    "summary": "In a moment echoing the market-expanding Wegovy pill approval that Novo clinched in late 2025, the Danish drugmaker has rounded out 2026 with a green light for CagriSema, an obesity agent expected to form the vanguard of a new wave of amylin analogue-incorporating combination therapies.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-19T03:58:07.379667+00:00",
-    "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "DEA judge rejects recommendation to reclassify marijuana to Schedule 3",
-    "url": "https://thehill.com/policy/healthcare/6292150-dea-judge-rejects-marijuana-rescheduling/",
-    "summary": "A judge for the Drug Enforcement Administration (DEA) issued an opinion Friday rejecting a 2023 recommendation that marijuana should be reclassified from Schedule 1 to Schedule 3, finding that marijuana has the same risk of abuse as other Schedule 1 substances. In 2023, the Department of Health and Human Services (HHS) under the Biden administration...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-18T23:42:51+00:00",
-    "date_str": "Dec 18, 2026"
-  },
-  {
-    "title": "Rand Paul blocks bipartisan effort to cap insulin at $35",
-    "url": "https://thehill.com/policy/healthcare/6292114-rand-paul-blocks-insulin-act/",
-    "summary": "Sen. Rand Paul (R-Ky.) blocked an effort Friday evening from two outgoing lawmakers to pass bipartisan legislation aimed at lowering the cost of insulin. Paul objected to a unanimous consent request from Sens. Susan Collins (R-Maine) and Jeanne Shaheen (D-N.H.) for their Improving Needed Safeguards for Users of Lifesaving Insulin Now (INSULIN) Act. In Friday...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-18T23:00:55+00:00",
-    "date_str": "Dec 18, 2026"
-  },
-  {
-    "title": "Why More Deals Do Not Guarantee Health System Growth",
-    "url": "https://medcitynews.com/2026/12/why-more-deals-do-not-guarantee-health-system-growth/",
-    "summary": "A health system should understand where it can improve care and build a sustainable business before deciding what to buy. More transactions alone will not deliver that result. Leaders have to choose where to invest, what to improve and, sometimes, what to stop doing. The post Why More Deals Do Not Guarantee Health System Growth appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-18T14:30:00+00:00",
-    "date_str": "Dec 18, 2026"
-  },
-  {
-    "title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
-    "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
-    "summary": "FDA officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a related pilot program.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-18T17:21:39+00:00",
-    "date_str": "Dec 18, 2026"
-  },
-  {
-    "title": "STAT+: Claude ‘conjectures’ some very weird biology",
-    "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
-    "summary": "Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-18T15:58:05+00:00",
-    "date_str": "Dec 18, 2026"
-  },
-  {
-    "title": "CDC director announces some laid-off employees are returning to agency",
-    "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
-    "summary": "The CDC is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-18T15:27:03+00:00",
-    "date_str": "Dec 18, 2026"
   }
 ]
