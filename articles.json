@@ -1,5 +1,115 @@
 [
   {
+    "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+    "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+    "summary": "Access to drug prevention education often depends on where a young person goes to school.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-29T09:30:00+00:00",
+    "date_str": "Dec 29, 2026"
+  },
+  {
+    "title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+    "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+    "summary": "STAT asked experts about the most important research in clinical AI published in 2026. Here are the papers they nominated, and why.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-29T09:30:00+00:00",
+    "date_str": "Dec 29, 2026"
+  },
+  {
+    "title": "3 questions about drug and addiction policy to watch",
+    "url": "https://www.statnews.com/2026/12/29/2027-drug-addiction-policy-preview-stat-3-to-watch-series/?utm_campaign=rss",
+    "summary": "Overdoses are back to pre-pandemic levels. But addiction experts worry about treatment cuts and new trends in the drug supply.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-29T09:30:00+00:00",
+    "date_str": "Dec 29, 2026"
+  },
+  {
+    "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+    "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+    "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-29T05:30:00+00:00",
+    "date_str": "Dec 29, 2026"
+  },
+  {
+    "title": "Health economist discusses the annual influx in gym memberships in the new year",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year",
+    "summary": "NPR's A Martinez speaks with Heather Royer, a health economist at UC Santa Barbara, about the financial boom for gyms in the new year.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-29T09:44:29+00:00",
+    "date_str": "Dec 29, 2026"
+  },
+  {
+    "title": "What Do Doctors Really Think of OpenEvidence?",
+    "url": "https://www.medpagetoday.com/publichealthpolicy/generalprofessionalissues/124442",
+    "summary": "(MedPage Today) -- OpenEvidence, an artificial intelligence (AI) chatbot for physicians, has taken medicine by storm, and most doctors who use it love it -- but they also warn that it should be used to sharpen, not replace, clinical judgment...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-29T14:00:00+00:00",
+    "date_str": "Dec 29, 2026"
+  },
+  {
+    "title": "Many Opioid Users Stop and Restart. Is It a Problem?",
+    "url": "https://www.medpagetoday.com/painmanagement/opioids/124441",
+    "summary": "(MedPage Today) -- People who stopped long-term prescription opioid therapy often reinitiated these painkillers within months, U.S. records showed. Out of more than 9.5 million patients who discontinued long-term opioids for 90 days, 41.6% restarted...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-29T13:30:00+00:00",
+    "date_str": "Dec 29, 2026"
+  },
+  {
+    "title": "Novel Agent Effective Against Sjogren's 'Brain Fog'",
+    "url": "https://www.medpagetoday.com/spotlight/acr-sjogrens-syndrome/124426",
+    "summary": "(MedPage Today) -- Nipocalimab (Imaavy) helped combat \"brain fog\" in patients with Sjögren's disease, a secondary analysis of phase II trial data suggested. Compared with patients randomized to placebo in the so-called DAHLIAS study, those...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-28T16:12:17+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "Top AML Takeaways From the ASH Annual Meeting",
+    "url": "https://www.medpagetoday.com/conference-insider/ash-aml-cll/124425",
+    "summary": "(MedPage Today) -- Ahead of this year's American Society of Hematology (ASH) annual meeting, Catherine Lai, MD, MPH, of the University of Pennsylvania in Philadelphia, previewed several key areas of research in acute myeloid leukemia (AML). In...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-28T15:42:53+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "2027 Is Going to Be a Good Year for Public Health",
+    "url": "https://www.medpagetoday.com/opinion/second-opinions/124423",
+    "summary": "(MedPage Today) -- This fall, policy analyst Steven Grossman, JD, wrote in MedPage Today about how an increasing number of Democrats in Congress could translate into better support for public health initiatives in 2027. He argued that sweeping...",
+    "source": "MedPageToday.com - medical news for physicians",
+    "category": "Senior Health",
+    "category_slug": "senior-health",
+    "date": "2026-12-28T15:30:00+00:00",
+    "date_str": "Dec 28, 2026"
+  },
+  {
+    "title": "Democrats have big plans for healthcare. Here's what could stand in their way",
+    "url": "https://thehill.com/policy/healthcare/6301736-democrats-healthcare-reform-challenges/",
+    "summary": "Democrats are ramping up for a fight to enact sweeping healthcare reforms when they take control of Congress next year, but achieving some of those legislative goals could be an uphill battle. The incoming Democratic leaders of both chambers, House Minority Leader Hakeem Jeffries (D-N.Y.) and Senate Minority Leader Chuck Schumer (D-N.Y.), have vowed to...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2026-12-29T11:00:00+00:00",
+    "date_str": "Dec 29, 2026"
+  },
+  {
     "title": "New blood test can detect changes associated with Alzheimer's disease",
     "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
     "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
@@ -2288,115 +2398,5 @@
     "category_slug": "medicare-news",
     "date": "2026-12-20T14:58:54+00:00",
     "date_str": "Dec 20, 2026"
-  },
-  {
-    "title": "Preventative Screening Can Save a Life",
-    "url": "https://medcitynews.com/2026/12/preventative-screening-can-save-a-life/",
-    "summary": "Blood tests may present a desirable alternative to traditional colonoscopies — but easier doesn’t always mean better. The post Preventative Screening Can Save a Life appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-20T14:47:00+00:00",
-    "date_str": "Dec 20, 2026"
-  },
-  {
-    "title": "Kratom is Driving the Next Wave of the Opioid Crisis — and America Isn’t Prepared",
-    "url": "https://medcitynews.com/2026/12/kratom-is-driving-the-next-wave-of-the-opioid-crisis-and-america-isnt-prepared/",
-    "summary": "Many have never touched heroin, fentanyl, or pills. They bought kratom and 7-OH products for energy or pain relief, with no idea how potent it was or that it could cause dependence. The post Kratom is Driving the Next Wave of the Opioid Crisis — and America Isn’t Prepared appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-20T14:11:00+00:00",
-    "date_str": "Dec 20, 2026"
-  },
-  {
-    "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
-    "url": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
-    "summary": "Medical technology company Elucid raised an upsized $80M in Series D financing, backed by GE Healthcare and IAG Capital Partners. The money will further commercialize its FFR-IQ platform, which is an AI-powered imaging tool that helps physicians detect cardiovascular risks earlier. The post Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease appeared first on MedCity News .",
-    "source": "MedCity News",
-    "category": "Medicare News",
-    "category_slug": "medicare-news",
-    "date": "2026-12-20T14:08:00+00:00",
-    "date_str": "Dec 20, 2026"
-  },
-  {
-    "title": "Even With Volunteering Option, Millions of Medicaid Recipients Could Lose Coverage",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/medicaid/124356",
-    "summary": "(MedPage Today) -- When new Medicaid work requirements take effect next month, recipients will have another way to keep their health coverage: volunteering. The option could spark a rise in volunteerism and provide an important backstop for recipients...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-20T15:00:00+00:00",
-    "date_str": "Dec 20, 2026"
-  },
-  {
-    "title": "Senators confirm Trump’s surgeon general nominee",
-    "url": "https://www.politico.com/news/2026/12/20/surgeon-general-nicole-saphier-rfk-casey-means-01222359",
-    "summary": "Nicole Saphier is seen as a more conventional doctor than two previous Trump picks he was forced to withdraw.",
-    "source": "Health Care",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-20T16:36:28+00:00",
-    "date_str": "Dec 20, 2026"
-  },
-  {
-    "title": "Bipartisan health bill passes in the 11th hour",
-    "url": "https://www.politico.com/news/2026/12/20/bipartisan-health-bill-doctors-pbms-biosimilars-01222187",
-    "summary": "Congress' package on affordability now heads to Trump’s desk.",
-    "source": "Health Care",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-20T12:45:56+00:00",
-    "date_str": "Dec 20, 2026"
-  },
-  {
-    "title": "Senate passes bipartisan health care package",
-    "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
-    "summary": "The Senate in an early Sunday morning vote passed bipartisan health legislation that boosts price transparency, protects physician pay and reforms the business practices of pharmacy middlemen, sending it to President Trump's desk in the final days of the 119th Congress. The Health Care Extenders & Improvement Act passed through the upper chamber in the...",
-    "source": "Healthcare News",
-    "category": "Industry News",
-    "category_slug": "industry-news",
-    "date": "2026-12-20T08:19:38+00:00",
-    "date_str": "Dec 20, 2026"
-  },
-  {
-    "title": "California bans quartz countertop fabrication",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
-    "summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-19T22:27:18+00:00",
-    "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "AI toys and why child development experts are concerned about them",
-    "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
-    "summary": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-19T22:27:14+00:00",
-    "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "30 Years of Statin Data; Cooling Saline for Thrombectomy",
-    "url": "https://www.medpagetoday.com/podcasts/healthwatch/124354",
-    "summary": "(MedPage Today) -- TTHealthWatch is a weekly podcast from Texas Tech. In it, Elizabeth Tracey, director of electronic media for Johns Hopkins Medicine in Baltimore, and Rick Lange, MD, president of Texas Tech Health El Paso, look at the top medical...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-19T19:00:00+00:00",
-    "date_str": "Dec 19, 2026"
-  },
-  {
-    "title": "Patient Care Is Killing Us",
-    "url": "https://www.medpagetoday.com/opinion/second-opinions/124345",
-    "summary": "(MedPage Today) -- For 8 to 10 hours a day during my career as an interventional cardiologist, I worked in a cath lab. I was bombarded by radiation and wore 30 lbs. of lead to protect myself from it. At 45, I ruptured a disc and was sidelined...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-19T17:00:00+00:00",
-    "date_str": "Dec 19, 2026"
   }
 ]
