@@ -1,5 +1,45 @@
 [
   {
+    "title": "STAT+: Inside one doctor’s efforts to preserve the lost art of breech births",
+    "url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/?utm_campaign=rss",
+    "summary": "One of the last doctors in the U.S. to offer women with breech babies an alternative to a C-section is planning to retire. Who will take her place?",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-31T09:30:00+00:00",
+    "date_str": "Dec 31, 2026"
+  },
+  {
+    "title": "Opinion: The most-read First Opinions of 2026",
+    "url": "https://www.statnews.com/2026/12/31/first-opinion-stat-most-read-2026/?utm_campaign=rss",
+    "summary": "STAT’s most read First Opinion essay of 2026 was no surprise.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-31T09:30:00+00:00",
+    "date_str": "Dec 31, 2026"
+  },
+  {
+    "title": "STAT+: The top medical advances of 2026",
+    "url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/?utm_campaign=rss",
+    "summary": "By any measure, 2026 was a banner year for medical innovation.",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-31T09:30:00+00:00",
+    "date_str": "Dec 31, 2026"
+  },
+  {
+    "title": "3 trends to watch in trust in science",
+    "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
+    "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+    "source": "STAT",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2026-12-31T09:30:00+00:00",
+    "date_str": "Dec 31, 2026"
+  },
+  {
     "title": "Progress Against Gun Violence Hits Stumbling Block",
     "url": "https://www.medpagetoday.com/publichealthpolicy/publichealth/124455",
     "summary": "(MedPage Today) -- As the Supreme Court decides a case that could reverse assault weapons bans in a dozen states, the issue of gun violence is once again in the spotlight. Yet this is only the latest in a series of initiatives specifically targeting...",
@@ -2357,46 +2397,6 @@
     "category": "Healthcare Policy",
     "category_slug": "healthcare-policy",
     "date": "2026-12-21T14:46:55+00:00",
-    "date_str": "Dec 21, 2026"
-  },
-  {
-    "title": "STAT+: Pharmalittle: We’re reading about FDA plans for clinical trials, an agency hiring spree, and more",
-    "url": "https://www.statnews.com/pharmalot/2026/12/21/fda-plans-to-accelerate-clinical-trials-hiring-spree/?utm_campaign=rss",
-    "summary": "The FDA announced a proposed rule to speed clinical trials and named nine companies that will participate in a pilot program aimed at reducing timelines",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-21T14:41:50+00:00",
-    "date_str": "Dec 21, 2026"
-  },
-  {
-    "title": "Esketamine Generic Approved for Depression",
-    "url": "https://www.medpagetoday.com/psychiatry/depression/124383",
-    "summary": "(MedPage Today) -- The FDA on Monday approved the first generic form of esketamine nasal spray (Spravato) for treating serious forms of depression in adults. The generic carries two indications, both in combination with an oral antidepressant...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-21T22:36:28+00:00",
-    "date_str": "Dec 21, 2026"
-  },
-  {
-    "title": "Medicaid, Obamacare: House Democratic Leader Unveils Week-1 Agenda for New Congress",
-    "url": "https://www.medpagetoday.com/washington-watch/washington-watch/124382",
-    "summary": "(MedPage Today) -- House Democratic Leader Hakeem Jeffries of New York on Friday unveiled the first 100 hours agenda for the new Congress -- reversing the Republican cuts to the Medicaid healthcare program, ending the war in Iran, and repealing...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-21T22:08:29+00:00",
-    "date_str": "Dec 21, 2026"
-  },
-  {
-    "title": "RSV Vaccine Effective in Seniors Beyond a Year but Wanes Over Time",
-    "url": "https://www.medpagetoday.com/infectiousdisease/rsv/124380",
-    "summary": "(MedPage Today) -- Vaccination against respiratory syncytial virus (RSV) in those 60 and older robustly protected against related emergency department (ED) visits and hospitalizations through the 2024-2025 RSV season, though effectiveness declined...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-21T22:00:00+00:00",
     "date_str": "Dec 21, 2026"
   }
 ]
