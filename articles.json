@@ -1,5 +1,45 @@
 [
   {
+    "title": "How 'Dry January' caught on",
+    "url": "https://www.npr.org/2027/01/01/nx-s1-5662527-e1/how-dry-january-caught-on",
+    "summary": "\"Dry January\" is the practice of not drinking for the first month of the new year. The phrase is trademarked, and began in 2011 with one person.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2027-01-01T22:57:32+00:00",
+    "date_str": "Jan 01, 2027"
+  },
+  {
+    "title": "RFK Jr. has an olive branch for the Democrats. They aren’t taking it.",
+    "url": "https://www.politico.com/news/2027/01/01/rfk-oversight-democrats-vaccines-food-pesticides-01226769",
+    "summary": "The health secretary thinks he can work with the incoming congressional majorities but he remains persona non grata to many in his former party.",
+    "source": "Health Care",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2027-01-01T15:00:00+00:00",
+    "date_str": "Jan 01, 2027"
+  },
+  {
+    "title": "Should adults get measles vaccine? Experts say yes for some amid outbreaks",
+    "url": "https://thehill.com/policy/healthcare/6309783-us-measles-cases-rising-adults-vaccination/",
+    "summary": "Public health experts are advising some adults to get vaccinated against measles as cases climb across the country. While filling vaccination gaps in younger populations remains the central focus of immunization efforts, the Centers for Disease Control and Prevention (CDC) recommends that people born in or after 1957 who are unsure of their measles vaccination...",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2027-01-01T22:00:00+00:00",
+    "date_str": "Jan 01, 2027"
+  },
+  {
+    "title": "Baby teething toys recalled due to risk of choking",
+    "url": "https://thehill.com/policy/healthcare/6311736-pearhead-christmas-teether-recall/",
+    "summary": "The recalls include about 61,150 Pearhead Christmas-themed teething toys.",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2027-01-01T17:21:17+00:00",
+    "date_str": "Jan 01, 2027"
+  },
+  {
     "title": "2 hospitalized in listeria outbreak linked to recalled cheeses: What to know",
     "url": "https://thehill.com/policy/healthcare/6311467-california-brie-listeria-outbreak/",
     "summary": "A California-based cheese company is voluntarily recalling its soft-ripened cheese products after two samples tested positive for Listeria monocytogenes.",
@@ -2358,45 +2398,5 @@
     "category_slug": "senior-health",
     "date": "2026-12-21T16:30:26+00:00",
     "date_str": "Dec 21, 2026"
-  },
-  {
-    "title": "AI Chatbot Detects Man's Mini-Stroke",
-    "url": "https://www.medpagetoday.com/casestudies/emergencymedicine/124364",
-    "summary": "(MedPage Today) -- A hospital in Israel said it treated the first recorded case of a patient identified by an AI chatbot as having stroke symptoms during an unrelated chat. A 60-year-old man was using ChatGPT to help with a technical computer...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-21T14:20:11+00:00",
-    "date_str": "Dec 21, 2026"
-  },
-  {
-    "title": "Dogs Killed Doctor; 'Christmas Coronary' Warning; FDA Allows Cancer-Bleach Trial",
-    "url": "https://www.medpagetoday.com/primarycare/generalprimarycare/124363",
-    "summary": "(MedPage Today) -- Note that some links may require registration or subscription. An attack by dogs during a jog led to the October death of Heather Kovich, MD, a prominent family medicine physician in New Mexico who worked at the Northern Navajo...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-21T14:07:41+00:00",
-    "date_str": "Dec 21, 2026"
-  },
-  {
-    "title": "2027 Outlook: Women’s health could see increased investment, research amid new federal attention",
-    "url": "https://www.fiercehealthcare.com/regulatory/2027-outlook-womens-health-could-see-increased-investment-research-amid-new-federal",
-    "summary": "Women's health leaders anticipate increased investment, consolidation and greater adoption of AI and digital health tools in 2027, particularly in areas such as menopause care, diagnostics and preventive services.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-22T13:31:30.430826+00:00",
-    "date_str": "Dec 22, 2026"
-  },
-  {
-    "title": "2027 Outlook: Value-based care enters its 'prove-it' year as budgets tighten",
-    "url": "https://www.fiercehealthcare.com/payers/2027-outlook-value-based-care-enters-its-prove-it-year-budgets-tighten",
-    "summary": "Operationalizing value-based care remains painstakingly hard. Here are the top predictions for the next era of VBC, based on interviews with 18 experts across markets.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-22T13:31:30.430876+00:00",
-    "date_str": "Dec 22, 2026"
   }
 ]
