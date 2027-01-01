@@ -1,5 +1,15 @@
 [
   {
+    "title": "2 hospitalized in listeria outbreak linked to recalled cheeses: What to know",
+    "url": "https://thehill.com/policy/healthcare/6311467-california-brie-listeria-outbreak/",
+    "summary": "A California-based cheese company is voluntarily recalling its soft-ripened cheese products after two samples tested positive for Listeria monocytogenes.",
+    "source": "Healthcare News",
+    "category": "Industry News",
+    "category_slug": "industry-news",
+    "date": "2027-01-01T13:42:01+00:00",
+    "date_str": "Jan 01, 2027"
+  },
+  {
     "title": "With few federal or state rules on kratom, counties make their own",
     "url": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
     "summary": "Several counties in New York have passed or are considering banning the sale of the highly addictive drug kratom. The federal government and the state both have restrictions on some — but not all — forms of the drug.",
@@ -2387,16 +2397,6 @@
     "category": "Drug Coverage",
     "category_slug": "drug-coverage",
     "date": "2026-12-22T13:31:30.430876+00:00",
-    "date_str": "Dec 22, 2026"
-  },
-  {
-    "title": "2027 Outlook: Medicare Advantage's star ratings set for more volatility",
-    "url": "https://www.fiercehealthcare.com/payers/2027-outlook-medicare-advantages-star-ratings-set-more-volatility",
-    "summary": "Significant shifts in methodology and yo-yoing scores have pushed insurers to embrace legal avenues to seek change. And that is likely to be the status quo, with more policy changes on the way.",
-    "source": "Fierce Healthcare",
-    "category": "Drug Coverage",
-    "category_slug": "drug-coverage",
-    "date": "2026-12-22T13:31:30.430904+00:00",
     "date_str": "Dec 22, 2026"
   }
 ]
