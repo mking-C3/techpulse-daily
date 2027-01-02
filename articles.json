@@ -1,5 +1,45 @@
 [
   {
+    "title": "FDA approves a record 61 novel drugs in 2026, from cancer to weight loss",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6095446/fda-approves-a-record-61-novel-drugs-in-2026-from-cancer-to-weight-loss",
+    "summary": "The Food and Drug Administration approved more novel drugs in 2026 than any other year: 61. These are new molecular entities that span cancer treatments, weight loss drugs and rare diseases.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2027-01-02T12:40:28+00:00",
+    "date_str": "Jan 02, 2027"
+  },
+  {
+    "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+    "summary": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2027-01-02T10:00:00+00:00",
+    "date_str": "Jan 02, 2027"
+  },
+  {
+    "title": "What to do if you're having trouble getting your estrogen patch",
+    "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+    "summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+    "source": "NPR Topics: Health",
+    "category": "Healthcare Policy",
+    "category_slug": "healthcare-policy",
+    "date": "2027-01-02T10:00:00+00:00",
+    "date_str": "Jan 02, 2027"
+  },
+  {
+    "title": "Bernie Sanders and Rand Paul are about to go one-on-one",
+    "url": "https://www.politico.com/news/2027/01/02/bernie-sanders-rand-paul-health-committee-medicare-for-all-01220932",
+    "summary": "The Senate Health Committee’s new leaders are promising a full debate on Medicare for All.",
+    "source": "Health Care",
+    "category": "Drug Coverage",
+    "category_slug": "drug-coverage",
+    "date": "2027-01-02T12:00:00+00:00",
+    "date_str": "Jan 02, 2027"
+  },
+  {
     "title": "How 'Dry January' caught on",
     "url": "https://www.npr.org/2027/01/01/nx-s1-5662527-e1/how-dry-january-caught-on",
     "summary": "\"Dry January\" is the practice of not drinking for the first month of the new year. The phrase is trademarked, and began in 2011 with one person.",
@@ -2358,45 +2398,5 @@
     "category_slug": "healthcare-policy",
     "date": "2026-12-22T09:30:00+00:00",
     "date_str": "Dec 22, 2026"
-  },
-  {
-    "title": "STAT+: The 3 major health care fights to watch in 2027",
-    "url": "https://www.statnews.com/2026/12/22/democrats-2027-health-care-agenda-3-fights-to-watch/?utm_campaign=rss",
-    "summary": "STAT reveals how Democrats will approach the biggest health policy fights of 2027.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-22T09:30:00+00:00",
-    "date_str": "Dec 22, 2026"
-  },
-  {
-    "title": "STAT+: Federal investigators ramp up scrutiny of Epic’s alleged information blocking practices",
-    "url": "https://www.statnews.com/2026/12/22/epic-systems-information-blocking-hhs-ftc-texas-ag-investigation/?utm_campaign=rss",
-    "summary": "Federal agencies appear to be intensifying their scrutiny of the business practices of electronic health records giant Epic Systems, according to multiple sources.",
-    "source": "STAT",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-22T09:30:00+00:00",
-    "date_str": "Dec 22, 2026"
-  },
-  {
-    "title": "Add bacteria to mosquito eggs to stop viruses. Release the bugs. Then what happens?",
-    "url": "https://www.npr.org/2026/12/22/nx-s1-6053167/dengue-mosquitoes-eggs-bacteria-wolbachia",
-    "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
-    "source": "NPR Topics: Health",
-    "category": "Healthcare Policy",
-    "category_slug": "healthcare-policy",
-    "date": "2026-12-22T12:20:54+00:00",
-    "date_str": "Dec 22, 2026"
-  },
-  {
-    "title": "Hospital Fires Doctor After Pregnant Patients Were Given Drugs Without Consent",
-    "url": "https://www.medpagetoday.com/publichealthpolicy/ethics/124370",
-    "summary": "(MedPage Today) -- A New York City hospital serving a low-income community has fired a doctor after inspectors found that dozens of pregnant patients were prescribed medications without being told of the potential risks to themselves or their babies...",
-    "source": "MedPageToday.com - medical news for physicians",
-    "category": "Senior Health",
-    "category_slug": "senior-health",
-    "date": "2026-12-21T16:30:26+00:00",
-    "date_str": "Dec 21, 2026"
   }
 ]
